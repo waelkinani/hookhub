@@ -1,0 +1,1703 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - navigation [ref=e5]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - button "Open Menu Icon" [ref=e10]:
+              - img [ref=e11]
+            - link "CNN logo" [ref=e14] [cursor=pointer]:
+              - /url: https://www.cnn.com
+              - img [ref=e16]
+            - navigation [ref=e19]:
+              - generic [ref=e20]:
+                - link "US" [ref=e22] [cursor=pointer]:
+                  - /url: https://www.cnn.com/us
+                - link "World" [ref=e24] [cursor=pointer]:
+                  - /url: https://www.cnn.com/world
+                - link "Politics" [ref=e26] [cursor=pointer]:
+                  - /url: https://www.cnn.com/politics
+                - link "Business" [ref=e28] [cursor=pointer]:
+                  - /url: https://www.cnn.com/business
+                - link "Health" [ref=e30] [cursor=pointer]:
+                  - /url: https://www.cnn.com/health
+                - generic [ref=e32] [cursor=pointer]: More
+          - generic [ref=e33]:
+            - link "Watch" [ref=e34] [cursor=pointer]:
+              - /url: https://www.cnn.com/subscription/all-access?source=sub_web_wall-wat-nav
+            - link "Subscribe Button" [ref=e35] [cursor=pointer]: Subscribe
+            - navigation "User Account Nav" [ref=e37]:
+              - link "User Account Log In Button" [ref=e39] [cursor=pointer]: Sign in
+        - separator [ref=e40]
+  - generic [ref=e41]:
+    - main [ref=e44]:
+      - generic [ref=e48]:
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - 'link "Live Updates: War with Iran |" [ref=e57] [cursor=pointer]':
+              - /url: /2026/05/25/world/live-news/iran-war-us-peace-deal
+              - generic [ref=e58]:
+                - generic [ref=e59]:
+                  - generic [ref=e60]: "Live Updates:"
+                  - text: War with Iran
+                - text: "|"
+          - listitem [ref=e61]:
+            - 'link "Trending: California chemical tank |" [ref=e62] [cursor=pointer]':
+              - /url: /2026/05/24/us/california-orange-county-evacuation-what-we-know-hnk
+              - generic [ref=e63]:
+                - generic [ref=e64]:
+                  - generic [ref=e65]: "Trending:"
+                  - text: California chemical tank
+                - text: "|"
+          - listitem [ref=e66]:
+            - link "Pope Leo AI warning |" [ref=e67] [cursor=pointer]:
+              - /url: /2026/05/25/europe/pope-leo-ai-encyclical-magnifica-humanitas-intl
+              - generic [ref=e68]:
+                - generic [ref=e69]: Pope Leo AI warning
+                - text: "|"
+          - listitem [ref=e70]:
+            - link "Cannes Film Festival style |" [ref=e71] [cursor=pointer]:
+              - /url: /2026/05/13/style/cannes-film-festival-2026-red-carpet-fashion
+              - generic [ref=e72]:
+                - generic [ref=e73]: Cannes Film Festival style
+                - text: "|"
+          - listitem [ref=e74]:
+            - link "Indianapolis 500 |" [ref=e75] [cursor=pointer]:
+              - /url: /2026/05/24/sport/indianapolis-500-felix-rosenqvist
+              - generic [ref=e76]:
+                - generic [ref=e77]: Indianapolis 500
+                - text: "|"
+          - listitem [ref=e78]:
+            - 'link "CNN Underscored: Memorial Day sales" [ref=e79] [cursor=pointer]':
+              - /url: https://www.cnn.com/cnn-underscored/deals/best-memorial-day-sales-2026-05-25
+              - generic [ref=e81]:
+                - generic [ref=e82]: "CNN Underscored:"
+                - text: Memorial Day sales
+        - generic [ref=e86]:
+          - generic [ref=e89]:
+            - list [ref=e93]:
+              - listitem [ref=e94]:
+                - link "Health workers are sprayed with disinfectant after coming into contact with the body of a person suspected of having died from Ebola in Bunia, in the eastern Democratic Republic of the Congo, on Monday, May 25. Exclusive for Subscribers" [ref=e95] [cursor=pointer]:
+                  - /url: /2026/05/25/politics/global-virus-response-trump-administration
+                  - generic [ref=e97]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Health workers are sprayed with disinfectant after coming into contact with the body of a person suspected of having died from Ebola in Bunia, in the eastern Democratic Republic of the Congo, on Monday, May 25."
+                      - generic:
+                        - generic:
+                          - generic: Exclusive for Subscribers
+                - link "Trump admin shutting key US researchers out of global virus response talks, documents and sources reveal" [ref=e98] [cursor=pointer]:
+                  - /url: /2026/05/25/politics/global-virus-response-trump-administration
+                  - generic [ref=e100]: ": Trump admin shutting key US researchers out of global virus response talks, documents and sources reveal"
+            - list [ref=e104]:
+              - listitem [ref=e105]:
+                - link [ref=e106] [cursor=pointer]:
+                  - /url: /2026/05/24/us/california-orange-county-evacuation-what-we-know-hnk
+                - link "Evacuations reduced in California chemical tank emergency after worst-case explosion risk eliminated" [ref=e109] [cursor=pointer]:
+                  - /url: /2026/05/24/us/california-orange-county-evacuation-what-we-know-hnk
+                  - generic [ref=e111]: Evacuations reduced in California chemical tank emergency after worst-case explosion risk eliminated
+            - list [ref=e115]:
+              - listitem [ref=e116]:
+                - link "A neighborhood east of downtown New Orleans flooded after Hurricane Katrina, August 30, 2005." [ref=e117] [cursor=pointer]:
+                  - /url: /2026/05/25/climate/new-orleans-sea-level-rise-relocation
+                  - generic [ref=e119]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "A neighborhood east of downtown New Orleans flooded after Hurricane Katrina, August 30, 2005."
+                - link "Rising seas will swallow New Orleans. People need to start relocating now, scientists say" [ref=e120] [cursor=pointer]:
+                  - /url: /2026/05/25/climate/new-orleans-sea-level-rise-relocation
+                  - generic [ref=e122]: Rising seas will swallow New Orleans. People need to start relocating now, scientists say
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - link "US conducted strikes in southern Iran claiming self defense" [ref=e128] [cursor=pointer]:
+                - /url: /2026/05/25/world/live-news/iran-war-us-peace-deal
+                - heading "US conducted strikes in southern Iran claiming self defense" [level=2] [ref=e129]
+              - list [ref=e132]:
+                - listitem [ref=e133]:
+                  - link "Iranian national flags are placed in front of the ruins of a building in a residential area in Tehran, Iran, on April 9, 2026. The area was struck during the U.S.-Israeli military operations on March 9. • Live Updates" [ref=e134] [cursor=pointer]:
+                    - /url: /2026/05/25/world/live-news/iran-war-us-peace-deal
+                    - generic [ref=e136]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Iranian national flags are placed in front of the ruins of a building in a residential area in Tehran, Iran, on April 9, 2026. The area was struck during the U.S.-Israeli military operations on March 9."
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic: •
+                              - text: Live Updates
+                  - link "US targets Iranian missile launch sites and boats as negotiations continue" [ref=e137] [cursor=pointer]:
+                    - /url: /2026/05/25/world/live-news/iran-war-us-peace-deal
+                    - generic [ref=e139]: ": US targets Iranian missile launch sites and boats as negotiations continue"
+                - listitem [ref=e140]:
+                  - 'link "Analysis : Why the potential Iran deal may be almost as divisive as the war itself" [ref=e141] [cursor=pointer]':
+                    - /url: /2026/05/25/politics/trump-iran-war-deal-analysis
+                    - generic [ref=e143]:
+                      - generic [ref=e144]: "Analysis :"
+                      - text: Why the potential Iran deal may be almost as divisive as the war itself
+                - listitem [ref=e145]:
+                  - link "Trump says his Iran deal won’t be like Obama’s. Will it? 1:55" [ref=e146] [cursor=pointer]:
+                    - /url: /2026/05/25/politics/video/trump-obama-iran-deal-vrtc
+                    - generic [ref=e148]:
+                      - text: Trump says his Iran deal won’t be like Obama’s. Will it?
+                      - generic [ref=e149]: 1:55
+            - generic [ref=e151]:
+              - heading "Memorial Day" [level=2] [ref=e153]
+              - list [ref=e156]:
+                - listitem [ref=e157]:
+                  - link "20260522-iran-fallen-us-members-13-split.jpg" [ref=e158] [cursor=pointer]:
+                    - /url: /2026/05/25/us/us-military-deaths-iran-war
+                    - generic [ref=e160]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "20260522-iran-fallen-us-members-13-split.jpg"
+                  - link "13 US service members have died in the war with Iran. Read their stories" [ref=e161] [cursor=pointer]:
+                    - /url: /2026/05/25/us/us-military-deaths-iran-war
+                    - generic [ref=e163]: 13 US service members have died in the war with Iran. Read their stories
+                - listitem [ref=e164]:
+                  - link "still_22649790_23466.922_still.jpg" [ref=e165] [cursor=pointer]:
+                    - /url: /2026/05/24/us/video/bugler-call-of-taps-memorial-digvivd
+                    - generic [ref=e167]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "still_22649790_23466.922_still.jpg"
+                  - link "Air Force band veteran honors fallen with bugler call of ‘Taps’ 2:30" [ref=e168] [cursor=pointer]:
+                    - /url: /2026/05/24/us/video/bugler-call-of-taps-memorial-digvivd
+                    - generic [ref=e170]:
+                      - text: Air Force band veteran honors fallen with bugler call of ‘Taps’
+                      - generic [ref=e171]: 2:30
+                - listitem [ref=e173]:
+                  - link "The remains of 44 people associated with the Continental Army were reinterred last week at a new memorial in Lake George Battlefield State Park in upstate New York." [ref=e174] [cursor=pointer]:
+                    - /url: /2026/05/25/us/revolutionary-war-soliders-burial-ny
+                    - generic [ref=e176]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "The remains of 44 people associated with the Continental Army were reinterred last week at a new memorial in Lake George Battlefield State Park in upstate New York."
+                  - link "After 250 years, Revolutionary War-era soldiers finally laid to rest in upstate New York" [ref=e177] [cursor=pointer]:
+                    - /url: /2026/05/25/us/revolutionary-war-soliders-burial-ny
+                    - generic [ref=e179]: After 250 years, Revolutionary War-era soldiers finally laid to rest in upstate New York
+          - generic [ref=e182]:
+            - list [ref=e186]:
+              - listitem [ref=e187]:
+                - generic [ref=e193]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNNHeadlines_WebDTC_1x1.jpg"
+                - link "Catch up on today’s headlines" [ref=e194] [cursor=pointer]:
+                  - /url: https://www.cnn.com/watch
+                  - generic [ref=e196]: Catch up on today’s headlines
+            - generic [ref=e197]:
+              - heading "Science" [level=2] [ref=e199]
+              - list [ref=e202]:
+                - listitem [ref=e203]:
+                  - link "The skeleton of the 'Trinity' Tyrannosaurus Rex pictured during a visit to the Sauriermuseum Aathal dinosaur museum in Seegraben, canton of Zurich, Switzerland on Monday 22 January 2024. Belgian businessman Huts and his companies Katoen Natie and Indaver bought the skeleton of the 'Trinity' Tyrannosaurus Rex for 5.6 million euros, to display it at the Boerentoren tower in the near future. BELGA PHOTO ERIC LALMAND (Photo by ERIC LALMAND / BELGA MAG / Belga via AFP) (Photo by ERIC LALMAND/BELGA MAG/AFP via Getty Images)" [ref=e204] [cursor=pointer]:
+                    - /url: /2026/05/25/science/t-rex-tiny-arms-function
+                    - generic [ref=e206]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "The skeleton of the 'Trinity' Tyrannosaurus Rex pictured during a visit to the Sauriermuseum Aathal dinosaur museum in Seegraben, canton of Zurich, Switzerland on Monday 22 January 2024. Belgian businessman Huts and his companies Katoen Natie and Indaver bought the skeleton of the 'Trinity' Tyrannosaurus Rex for 5.6 million euros, to display it at the Boerentoren tower in the near future. BELGA PHOTO ERIC LALMAND (Photo by ERIC LALMAND / BELGA MAG / Belga via AFP) (Photo by ERIC LALMAND/BELGA MAG/AFP via Getty Images)"
+                  - link "Why did meat-eating dinosaurs like T. rex have tiny arms? Scientists now think they know" [ref=e207] [cursor=pointer]:
+                    - /url: /2026/05/25/science/t-rex-tiny-arms-function
+                    - generic [ref=e209]: Why did meat-eating dinosaurs like T. rex have tiny arms? Scientists now think they know
+            - generic [ref=e210]:
+              - heading "Streaming Now" [level=2] [ref=e212]
+              - list [ref=e215]:
+                - listitem [ref=e216]:
+                  - link "CNN_WhyWeDream_DigitalSpec_1440x810_MG_HomepageFeatureCard_v1.png" [ref=e217] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos/title-2569909
+                    - generic [ref=e219]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "CNN_WhyWeDream_DigitalSpec_1440x810_MG_HomepageFeatureCard_v1.png"
+                  - link "Examining the legacy of WWII through those who lived it" [ref=e220] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos/title-2569909
+                    - generic [ref=e222]: Examining the legacy of WWII through those who lived it
+        - generic [ref=e225]:
+          - heading "Streaming now on All Access" [level=2] [ref=e226]:
+            - link "Streaming now on All Access" [ref=e227] [cursor=pointer]:
+              - /url: https://www.cnn.com/watch
+          - list [ref=e235]:
+            - listitem [ref=e236]:
+              - link "TSEVEN Peace Honor STP.png" [ref=e237] [cursor=pointer]:
+                - /url: https://www.cnn.com/videos/title-2055492?episode=2058210&source=subwall:vod:episode-2058210
+                - generic [ref=e239]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "TSEVEN Peace Honor STP.png"
+              - 'link "Memorial Day: the impact of the Vietnam War" [ref=e240] [cursor=pointer]':
+                - /url: https://www.cnn.com/videos/title-2055492?episode=2058210&source=subwall:vod:episode-2058210
+                - generic [ref=e242]: "Memorial Day: the impact of the Vietnam War"
+            - listitem [ref=e243]:
+              - link "Presidents LKL.jpg" [ref=e244] [cursor=pointer]:
+                - /url: https://www.cnn.com/videos/title-2586297?episode=2586335&source=subwall:vod:episode-2586335
+                - generic [ref=e246]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Presidents LKL.jpg"
+              - link "Hear about the moments that defined these six presidents, in their own words" [ref=e247] [cursor=pointer]:
+                - /url: https://www.cnn.com/videos/title-2586297?episode=2586335&source=subwall:vod:episode-2586335
+                - generic [ref=e249]: Hear about the moments that defined these six presidents, in their own words
+            - listitem [ref=e250]:
+              - link "1440x810 - Texted Key Art for Show Page (7).png" [ref=e251] [cursor=pointer]:
+                - /url: https://www.cnn.com/videos/title-2599073
+                - generic [ref=e253]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "1440x810 - Texted Key Art for Show Page (7).png"
+              - link "The wild sporting experiment where drugs are encouraged" [ref=e254] [cursor=pointer]:
+                - /url: https://www.cnn.com/videos/title-2599073
+                - generic [ref=e256]: The wild sporting experiment where drugs are encouraged
+            - listitem [ref=e257]:
+              - link "Live" [ref=e258] [cursor=pointer]:
+                - /url: https://www.cnn.com/watch?source=sub_web_wa
+                - generic [ref=e260]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: Live
+              - link "Watch CNN" [ref=e261] [cursor=pointer]:
+                - /url: https://www.cnn.com/watch?source=sub_web_wa
+                - generic [ref=e263]: ": Watch CNN"
+        - generic [ref=e267]:
+          - generic [ref=e271]:
+            - heading "More Top Stories" [level=2] [ref=e273]
+            - list [ref=e276]:
+              - listitem [ref=e277]:
+                - link "The New York Knicks hold the Eastern Conference Championship trophy after Game 4 in the Eastern Conference finals NBA basketball playoffs series against the Cleveland Cavaliers in Cleveland, Monday, May 25, 2026. Breaking News" [ref=e278] [cursor=pointer]:
+                  - /url: /2026/05/25/sport/knicks-sweep-cavaliers-eastern-conference-finals
+                  - generic [ref=e280]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "The New York Knicks hold the Eastern Conference Championship trophy after Game 4 in the Eastern Conference finals NBA basketball playoffs series against the Cleveland Cavaliers in Cleveland, Monday, May 25, 2026."
+                      - generic:
+                        - generic:
+                          - generic: Breaking News
+                - link "Knicks blow out Cavaliers to complete sweep and reach first NBA Finals since 1999" [ref=e281] [cursor=pointer]:
+                  - /url: /2026/05/25/sport/knicks-sweep-cavaliers-eastern-conference-finals
+                  - generic [ref=e283]: ": Knicks blow out Cavaliers to complete sweep and reach first NBA Finals since 1999"
+              - listitem [ref=e284]:
+                - link "Pope Leo calls for AI to be disarmed" [ref=e285] [cursor=pointer]:
+                  - /url: /2026/05/25/europe/pope-leo-ai-encyclical-magnifica-humanitas-intl
+                  - generic [ref=e287]: Pope Leo calls for AI to be disarmed
+              - listitem [ref=e288]:
+                - link "Houston Astros pitchers combine for first no-hitter in MLB since 2024" [ref=e289] [cursor=pointer]:
+                  - /url: /2026/05/25/sport/houston-astros-combined-no-hitter
+                  - generic [ref=e291]: Houston Astros pitchers combine for first no-hitter in MLB since 2024
+              - listitem [ref=e292]:
+                - link "Atlanta metro downpour leads to massive fish kill on the Chattahoochee River" [ref=e293] [cursor=pointer]:
+                  - /url: /2026/05/25/weather/atlanta-chattahoochee-river-fish-kill-massive
+                  - generic [ref=e295]: Atlanta metro downpour leads to massive fish kill on the Chattahoochee River
+              - listitem [ref=e296]:
+                - link "Sonny Rollins, saxophonist and restless genius of jazz, dead at 95" [ref=e297] [cursor=pointer]:
+                  - /url: /2026/05/25/entertainment/sonny-rollins-saxophonist-death-hnk
+                  - generic [ref=e299]: Sonny Rollins, saxophonist and restless genius of jazz, dead at 95
+              - listitem [ref=e300]:
+                - link "A hunger strike at an ICE facility in New Jersey has spurred protests. Here’s what we know" [ref=e301] [cursor=pointer]:
+                  - /url: /2026/05/25/us/new-jersey-ice-facility-protests
+                  - generic [ref=e303]: A hunger strike at an ICE facility in New Jersey has spurred protests. Here’s what we know
+              - listitem [ref=e304]:
+                - link "Man trapped in cave for 6 hours 0:54" [ref=e305] [cursor=pointer]:
+                  - /url: /2026/05/25/us/video/man-trapped-cave-6-hours-digvid-vrtc
+                  - generic [ref=e307]:
+                    - text: Man trapped in cave for 6 hours
+                    - generic [ref=e308]: 0:54
+          - generic [ref=e313]:
+            - generic [ref=e314]:
+              - heading "Tourism drop" [level=2] [ref=e316]
+              - list [ref=e319]:
+                - listitem [ref=e320]:
+                  - link "internationaltourism.jpg Analysis for Subscribers" [ref=e321] [cursor=pointer]:
+                    - /url: /2026/05/25/travel/analysis-tourism-fewer-international-visitors-2025-vis
+                    - generic [ref=e323]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "internationaltourism.jpg"
+                        - generic:
+                          - generic:
+                            - generic: Analysis for Subscribers
+                  - link "Staggering dip in US tourism is a troubling sign for the future" [ref=e324] [cursor=pointer]:
+                    - /url: /2026/05/25/travel/analysis-tourism-fewer-international-visitors-2025-vis
+                    - generic [ref=e326]: ": Staggering dip in US tourism is a troubling sign for the future"
+            - generic [ref=e327]:
+              - heading "Politics" [level=2] [ref=e329]
+              - list [ref=e332]:
+                - listitem [ref=e333]:
+                  - link "State Rep. James Talarico speaks at a rally after securing the Democratic Party Senate nomination at Emo's in Austin, Texas, on March 4." [ref=e334] [cursor=pointer]:
+                    - /url: /2026/05/25/politics/james-talarico-ken-paxton-texas-senate-vegan
+                    - generic [ref=e336]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "State Rep. James Talarico speaks at a rally after securing the Democratic Party Senate nomination at Emo's in Austin, Texas, on March 4."
+                  - 'link "A ‘vegan’ and ‘Tala-freak-o’: GOP prepares furious general election messaging blitz against Talarico" [ref=e337] [cursor=pointer]':
+                    - /url: /2026/05/25/politics/james-talarico-ken-paxton-texas-senate-vegan
+                    - generic [ref=e339]: "A ‘vegan’ and ‘Tala-freak-o’: GOP prepares furious general election messaging blitz against Talarico"
+                - listitem [ref=e340]:
+                  - link "Senator Markwayne Mullin departs after a Senate Homeland Security and Governmental Affairs Committee confirmation hearing on Capitol Hill in Washington, DC, in March." [ref=e341] [cursor=pointer]:
+                    - /url: /2026/05/25/politics/markwayne-mullin-dhs-deportations-immigration
+                    - generic [ref=e343]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Senator Markwayne Mullin departs after a Senate Homeland Security and Governmental Affairs Committee confirmation hearing on Capitol Hill in Washington, DC, in March."
+                  - 'link "Mullin’s first two months at DHS: deportations, threats against sanctuary cities — and a lower profile" [ref=e344] [cursor=pointer]':
+                    - /url: /2026/05/25/politics/markwayne-mullin-dhs-deportations-immigration
+                    - generic [ref=e346]: "Mullin’s first two months at DHS: deportations, threats against sanctuary cities — and a lower profile"
+          - generic [ref=e352]:
+            - heading "CNN Underscored" [level=2] [ref=e356]
+            - list [ref=e359]:
+              - listitem [ref=e360]:
+                - link "Best neck fans-cnnu-.jpg" [ref=e361] [cursor=pointer]:
+                  - /url: /cnn-underscored/reviews/best-neck-fan
+                  - generic [ref=e363]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Best neck fans-cnnu-.jpg"
+                - link "A neck fan is a must this summer. Here are the two you should buy this season" [ref=e364] [cursor=pointer]:
+                  - /url: /cnn-underscored/reviews/best-neck-fan
+                  - generic [ref=e366]: A neck fan is a must this summer. Here are the two you should buy this season
+              - listitem [ref=e367]:
+                - link "The Shark and Dreo misting fans, side by side on top of a dresser" [ref=e368] [cursor=pointer]:
+                  - /url: /cnn-underscored/deals/amazon-memorial-day-sale-2026-05-25
+                  - generic [ref=e370]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "The Shark and Dreo misting fans, side by side on top of a dresser"
+                - link "Last chance to shop these thousands of Memorial Day deals at Amazon" [ref=e371] [cursor=pointer]:
+                  - /url: /cnn-underscored/deals/amazon-memorial-day-sale-2026-05-25
+                  - generic [ref=e373]: Last chance to shop these thousands of Memorial Day deals at Amazon
+              - listitem [ref=e374]:
+                - link "Oclean A10 AirPump Water Flosser on a blue table top in front of the other water flossers" [ref=e375] [cursor=pointer]:
+                  - /url: /cnn-underscored/reviews/best-water-flosser
+                  - generic [ref=e377]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Oclean A10 AirPump Water Flosser on a blue table top in front of the other water flossers"
+                - link "Water flossers can keep you out of the dentist’s chair. Here are 3 that really work" [ref=e378] [cursor=pointer]:
+                  - /url: /cnn-underscored/reviews/best-water-flosser
+                  - generic [ref=e380]: Water flossers can keep you out of the dentist’s chair. Here are 3 that really work
+        - generic [ref=e385]:
+          - generic [ref=e389]:
+            - heading "Check these out" [level=2] [ref=e391]
+            - list [ref=e394]:
+              - listitem [ref=e395]:
+                - link "CJ ENM_아파트(The House). “The House,” a 60-minute feature film shot with real actors against a green screen. The backgrounds are generated by AI." [ref=e396] [cursor=pointer]:
+                  - /url: /world/south-korea-film-industry-ai-hnk-spc
+                  - generic [ref=e398]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "CJ ENM_아파트(The House). “The House,” a 60-minute feature film shot with real actors against a green screen. The backgrounds are generated by AI."
+                - link "South Korea’s movie industry is embracing AI. Will K-film lose its magic?" [ref=e399] [cursor=pointer]:
+                  - /url: /world/south-korea-film-industry-ai-hnk-spc
+                  - generic [ref=e401]: South Korea’s movie industry is embracing AI. Will K-film lose its magic?
+              - listitem [ref=e402]:
+                - link [ref=e403] [cursor=pointer]:
+                  - /url: /world/video/kpop-mexico-intldsk-digivid
+                - link "CNN joins K-pop dance class as craze sweeps Mexico 2:56" [ref=e406] [cursor=pointer]:
+                  - /url: /world/video/kpop-mexico-intldsk-digivid
+                  - generic [ref=e408]:
+                    - text: CNN joins K-pop dance class as craze sweeps Mexico
+                    - generic [ref=e409]: 2:56
+              - listitem [ref=e411]:
+                - link "An EasyJet flight was forced to divert to Rome after crew found out a passenger had left a power bank charging a device in their hold luggage." [ref=e412] [cursor=pointer]:
+                  - /url: /2026/05/25/travel/flight-diverted-power-bank-rome-scli-intl
+                  - generic [ref=e414]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "An EasyJet flight was forced to divert to Rome after crew found out a passenger had left a power bank charging a device in their hold luggage."
+                - link "Flight diverted because of power bank charging device in luggage" [ref=e415] [cursor=pointer]:
+                  - /url: /2026/05/25/travel/flight-diverted-power-bank-rome-scli-intl
+                  - generic [ref=e417]: Flight diverted because of power bank charging device in luggage
+              - listitem [ref=e418]:
+                - link [ref=e419] [cursor=pointer]:
+                  - /url: /2026/05/13/style/cannes-film-festival-2026-red-carpet-fashion
+                - 'link "Tilda Swinton, Demi Moore and Stella Maxwell: The best closing looks from Cannes Film Festival" [ref=e422] [cursor=pointer]':
+                  - /url: /2026/05/13/style/cannes-film-festival-2026-red-carpet-fashion
+                  - generic [ref=e424]: "Tilda Swinton, Demi Moore and Stella Maxwell: The best closing looks from Cannes Film Festival"
+          - generic [ref=e427]:
+            - generic [ref=e428]:
+              - heading "Health" [level=2] [ref=e430]
+              - list [ref=e433]:
+                - listitem [ref=e434]:
+                  - link "c-GettyImages-2264847017.jpg" [ref=e435] [cursor=pointer]:
+                    - /url: /2026/05/25/health/body-electric-breaks-manoush-zomorodi-wellness
+                    - generic [ref=e437]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "c-GettyImages-2264847017.jpg"
+                  - link "How to get our bodies and brains talking to each other again" [ref=e438] [cursor=pointer]:
+                    - /url: /2026/05/25/health/body-electric-breaks-manoush-zomorodi-wellness
+                    - generic [ref=e440]: How to get our bodies and brains talking to each other again
+            - generic [ref=e441]:
+              - heading "Around the World" [level=2] [ref=e443]
+              - list [ref=e446]:
+                - listitem [ref=e447]:
+                  - link [ref=e448] [cursor=pointer]:
+                    - /url: /2026/05/24/travel/video/japanese-edo-style-running-goes-viral-digvid-vrtc-hnk
+                  - link "Japanese ‘Edo-style’ running goes viral 1:42" [ref=e451] [cursor=pointer]:
+                    - /url: /2026/05/24/travel/video/japanese-edo-style-running-goes-viral-digvid-vrtc-hnk
+                    - generic [ref=e453]:
+                      - text: Japanese ‘Edo-style’ running goes viral
+                      - generic [ref=e454]: 1:42
+                - listitem [ref=e456]:
+                  - link "Nicole-Hoffer-2.jpg" [ref=e457] [cursor=pointer]:
+                    - /url: /travel/canada-house-d-day-intl
+                    - generic [ref=e459]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Nicole-Hoffer-2.jpg"
+                  - link "The D-Day mystery that began with strangers taking photos of a vacation home" [ref=e460] [cursor=pointer]:
+                    - /url: /travel/canada-house-d-day-intl
+                    - generic [ref=e462]: The D-Day mystery that began with strangers taking photos of a vacation home
+                - listitem [ref=e463]:
+                  - link "Scuba divers explore an underwater cave at the island of Brac, Croatia, September 2, 2023." [ref=e464] [cursor=pointer]:
+                    - /url: /2026/05/25/travel/cave-diving-maldives-explainer-intl
+                    - generic [ref=e466]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Scuba divers explore an underwater cave at the island of Brac, Croatia, September 2, 2023."
+                  - link "Cave diving is fraught with danger, but the reward is sights like nothing else on Earth" [ref=e467] [cursor=pointer]:
+                    - /url: /2026/05/25/travel/cave-diving-maldives-explainer-intl
+                    - generic [ref=e469]: Cave diving is fraught with danger, but the reward is sights like nothing else on Earth
+          - generic [ref=e473]:
+            - heading "For Subscribers" [level=2] [ref=e475]
+            - list [ref=e478]:
+              - listitem [ref=e479]:
+                - link "The Halley VI British Antarctic Research Station is built on hydraulic legs that allow it to climb through rising snow levels." [ref=e480] [cursor=pointer]:
+                  - /url: /2026/05/25/style/antarctica-architecture-hugh-broughton
+                  - generic [ref=e482]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "The Halley VI British Antarctic Research Station is built on hydraulic legs that allow it to climb through rising snow levels."
+                - link "Antarctica is architecture’s last frontier. One man is designing more of it than anyone else" [ref=e483] [cursor=pointer]:
+                  - /url: /2026/05/25/style/antarctica-architecture-hugh-broughton
+                  - generic [ref=e485]: ": Antarctica is architecture’s last frontier. One man is designing more of it than anyone else"
+              - listitem [ref=e486]:
+                - link "1Courtesy-Vidr-Photography.jpg" [ref=e487] [cursor=pointer]:
+                  - /url: /travel/airplane-emoji-text-chance-encounters
+                  - generic [ref=e489]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "1Courtesy-Vidr-Photography.jpg"
+                - 'link "He sent an emoji out of the blue to a woman he met on a plane. She replied: ‘Why are you sending me this?’" [ref=e490] [cursor=pointer]':
+                  - /url: /travel/airplane-emoji-text-chance-encounters
+                  - generic [ref=e492]: ": He sent an emoji out of the blue to a woman he met on a plane. She replied: ‘Why are you sending me this?’"
+              - listitem [ref=e493]:
+                - link "The Town of Jupiter hosted an e-bike town hall on March 20, 2025, in Jupiter, Florida. Interest in e-bike safety rose in the town following the death of a Jupiter Middle School student that month." [ref=e494] [cursor=pointer]:
+                  - /url: /2026/05/24/us/e-bike-dangers-regulations
+                  - generic [ref=e496]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "The Town of Jupiter hosted an e-bike town hall on March 20, 2025, in Jupiter, Florida. Interest in e-bike safety rose in the town following the death of a Jupiter Middle School student that month."
+                - link "What ER doctors, prosecutors and parents want you to know about e-bikes" [ref=e497] [cursor=pointer]:
+                  - /url: /2026/05/24/us/e-bike-dangers-regulations
+                  - generic [ref=e499]: ": What ER doctors, prosecutors and parents want you to know about e-bikes"
+              - listitem [ref=e500]:
+                - link "20240417_164609.jpg" [ref=e501] [cursor=pointer]:
+                  - /url: /travel/visiting-null-island-cruises
+                  - generic [ref=e503]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "20240417_164609.jpg"
+                - link "How a place that doesn’t exist became a tourist attraction for cruise ship passengers" [ref=e504] [cursor=pointer]:
+                  - /url: /travel/visiting-null-island-cruises
+                  - generic [ref=e506]: How a place that doesn’t exist became a tourist attraction for cruise ship passengers
+        - generic [ref=e510]:
+          - heading "CNN Underscored" [level=2] [ref=e511]:
+            - link "CNN Underscored" [ref=e512] [cursor=pointer]:
+              - /url: https://www.cnn.com/cnn-underscored
+          - generic [ref=e513]:
+            - generic [ref=e517]:
+              - heading "Best-In-Class" [level=2] [ref=e519]
+              - list [ref=e522]:
+                - listitem [ref=e523]:
+                  - link "linen clothing" [ref=e524] [cursor=pointer]:
+                    - /url: /cnn-underscored/fashion/linen-clothing-essentials
+                    - generic [ref=e526]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "linen clothing"
+                  - link "The best linen clothing for staying cool this summer, according to stylists and editors" [ref=e527] [cursor=pointer]:
+                    - /url: /cnn-underscored/fashion/linen-clothing-essentials
+                    - generic [ref=e529]: The best linen clothing for staying cool this summer, according to stylists and editors
+                - listitem [ref=e530]:
+                  - link "It’s time to buy a cooling fan. Here are the 4 we recommend for any size room" [ref=e531] [cursor=pointer]:
+                    - /url: /cnn-underscored/reviews/best-cooling-fans
+                    - generic [ref=e533]: It’s time to buy a cooling fan. Here are the 4 we recommend for any size room
+                - listitem [ref=e534]:
+                  - link "We found all the best deals on clothes just in time for summer" [ref=e535] [cursor=pointer]:
+                    - /url: /cnn-underscored/deals/clothing-sales-memorial-day-2026-05-25
+                    - generic [ref=e537]: We found all the best deals on clothes just in time for summer
+                - listitem [ref=e538]:
+                  - link "Drown out snores and noise with these best tested sleep headphones" [ref=e539] [cursor=pointer]:
+                    - /url: /cnn-underscored/reviews/best-headphones-for-sleeping
+                    - generic [ref=e541]: Drown out snores and noise with these best tested sleep headphones
+                - listitem [ref=e542]:
+                  - link "I overheat at night, but these cooling sheets help me fall asleep at the perfect temperature" [ref=e543] [cursor=pointer]:
+                    - /url: /cnn-underscored/reviews/best-cooling-sheets
+                    - generic [ref=e545]: I overheat at night, but these cooling sheets help me fall asleep at the perfect temperature
+            - generic [ref=e549]:
+              - heading "the best deals" [level=2] [ref=e551]
+              - list [ref=e554]:
+                - listitem [ref=e555]:
+                  - link "The Apple AirPods Pro 3 on top of a blue suitcase and a US passport" [ref=e556] [cursor=pointer]:
+                    - /url: /cnn-underscored/deals/best-memorial-day-sales-2026-05-25
+                    - generic [ref=e558]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "The Apple AirPods Pro 3 on top of a blue suitcase and a US passport"
+                  - link "Last chance to shop the best Memorial Day deals handpicked by our experts" [ref=e559] [cursor=pointer]:
+                    - /url: /cnn-underscored/deals/best-memorial-day-sales-2026-05-25
+                    - generic [ref=e561]: Last chance to shop the best Memorial Day deals handpicked by our experts
+                - listitem [ref=e562]:
+                  - link "Save hundreds on the best electric lawn mowers we’ve tested to ditch high gas prices" [ref=e563] [cursor=pointer]:
+                    - /url: /cnn-underscored/deals/ego-lawn-mower-memorial-day-sale-2026-05-25
+                    - generic [ref=e565]: Save hundreds on the best electric lawn mowers we’ve tested to ditch high gas prices
+                - listitem [ref=e566]:
+                  - link "Shop these mattress deals before they end at midnight" [ref=e567] [cursor=pointer]:
+                    - /url: /cnn-underscored/deals/memorial-day-mattress-sales-2026-05-25
+                    - generic [ref=e569]: Shop these mattress deals before they end at midnight
+                - listitem [ref=e570]:
+                  - link "Walmart celebrates the holiday by quietly dropping deals on Ninja, Dreo and more" [ref=e571] [cursor=pointer]:
+                    - /url: /cnn-underscored/deals/walmart-memorial-day-sale-2026-05-25
+                    - generic [ref=e573]: Walmart celebrates the holiday by quietly dropping deals on Ninja, Dreo and more
+                - listitem [ref=e574]:
+                  - link "Now is the best time to buy Apple AirPods with deals that take up to $50 off" [ref=e575] [cursor=pointer]:
+                    - /url: /cnn-underscored/deals/apple-airpods-memorial-day-deals-2026-05-25
+                    - generic [ref=e577]: Now is the best time to buy Apple AirPods with deals that take up to $50 off
+        - generic [ref=e590]:
+          - link "Bleacher Report" [ref=e592] [cursor=pointer]:
+            - /url: https://bleacherreport.com/?utm_source=cnn.com&utm_medium=referral&utm_campaign=editorial
+            - heading "Bleacher Report" [level=2] [ref=e593]:
+              - text: Bleacher Report
+              - img [ref=e594]
+          - list [ref=e598]:
+            - listitem [ref=e599]:
+              - link "Every NFL team's most exciting UDFA" [ref=e600] [cursor=pointer]:
+                - /url: https://bleacherreport.com/articles/25430296-every-nfl-teams-most-exciting-2026-undrafted-free-agent-addition?utm_source=cnn.com&utm_medium=referral&utm_campaign=editorial
+                - generic [ref=e602]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Every NFL team's most exciting UDFA"
+              - link "Every NFL team’s most exciting UDFA" [ref=e603] [cursor=pointer]:
+                - /url: https://bleacherreport.com/articles/25430296-every-nfl-teams-most-exciting-2026-undrafted-free-agent-addition?utm_source=cnn.com&utm_medium=referral&utm_campaign=editorial
+                - generic [ref=e605]: Every NFL team’s most exciting UDFA
+            - listitem [ref=e606]:
+              - 'link "Watch: MLB star’s shocking toothpaste routine" [ref=e607] [cursor=pointer]':
+                - /url: https://bleacherreport.com/articles/25430867-phillies-bryce-harper-applies-toothpaste-unique-way-new-tiktok-video?utm_source=cnn.com&utm_medium=referral&utm_campaign=editorial
+                - generic [ref=e609]: "Watch: MLB star’s shocking toothpaste routine"
+            - listitem [ref=e610]:
+              - link "Lane Kiffin may be reprimanded over controversial comments" [ref=e611] [cursor=pointer]:
+                - /url: https://bleacherreport.com/articles/25430880-lsus-lane-kiffin-discusses-past-comments-made-about-ole-miss-cfb-recruiting?utm_source=cnn.com&utm_medium=referral&utm_campaign=editorial
+                - generic [ref=e613]: Lane Kiffin may be reprimanded over controversial comments
+            - listitem [ref=e614]:
+              - link "Ex-NBA player trolling at college softball game" [ref=e615] [cursor=pointer]:
+                - /url: https://bleacherreport.com/articles/25430800-everything-jason-williams-daughter-mia-florida-texas-tech-coaches-said-after-hbp-softball-saga?utm_source=cnn.com&utm_medium=referral&utm_campaign=editorial
+                - generic [ref=e617]: Ex-NBA player trolling at college softball game
+            - listitem [ref=e618]:
+              - link "Re-grading MLB free-agent signings" [ref=e619] [cursor=pointer]:
+                - /url: https://bleacherreport.com/articles/25430284-re-grading-mlbs-biggest-free-agent-signings-2025-26-offseason?utm_source=cnn.com&utm_medium=referral&utm_campaign=editorial
+                - generic [ref=e621]: Re-grading MLB free-agent signings
+        - link "Logo_CNNWeather_brandingcrop.png" [ref=e629] [cursor=pointer]:
+          - /url: https://www.cnn.com/weather
+          - img "Logo_CNNWeather_brandingcrop.png" [ref=e633]
+        - generic [ref=e656]:
+          - heading "CNN Shorts" [level=2] [ref=e658]
+          - list [ref=e662]:
+            - listitem [ref=e663]:
+              - link "obama-trump-thumbnail-iran-vrtc-cln.jpg 1:55" [ref=e664] [cursor=pointer]:
+                - /url: /2026/05/25/politics/video/trump-obama-iran-deal-vrtc
+                - generic [ref=e666]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "obama-trump-thumbnail-iran-vrtc-cln.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:55
+              - link "Trump says his Iran deal won’t be like Obama’s. Will it?" [ref=e667] [cursor=pointer]:
+                - /url: /2026/05/25/politics/video/trump-obama-iran-deal-vrtc
+                - generic:
+                  - generic: Trump says his Iran deal won’t be like Obama’s. Will it?
+            - listitem [ref=e668]:
+              - link "119862_Iran FIFA Visas Clean VRTC Thumb.jpg 1:23" [ref=e669] [cursor=pointer]:
+                - /url: /2026/05/25/sport/video/iran-soccer-team-yet-to-secure-visas-for-world-cup-digvid-vrtc
+                - generic [ref=e671]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119862_Iran FIFA Visas Clean VRTC Thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:23
+              - link "Iran soccer team yet to secure visas for World Cup" [ref=e672] [cursor=pointer]:
+                - /url: /2026/05/25/sport/video/iran-soccer-team-yet-to-secure-visas-for-world-cup-digvid-vrtc
+                - generic:
+                  - generic: Iran soccer team yet to secure visas for World Cup
+            - listitem [ref=e673]:
+              - link "0:26" [ref=e674] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/protesters-carry-cloth-with-names-palestinian-children-killed-gaza-digvid-vrtc
+                - generic [ref=e676]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: 0:26
+              - link "Protesters carry cloth with names of Palestinian children killed in Gaza" [ref=e677] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/protesters-carry-cloth-with-names-palestinian-children-killed-gaza-digvid-vrtc
+                - generic:
+                  - generic: Protesters carry cloth with names of Palestinian children killed in Gaza
+            - listitem [ref=e678]:
+              - link "119874_ward pope ai.00_00_04_00.Still001.png 1:30" [ref=e679] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/pope-leo-ai-warning-vrtc
+                - generic [ref=e681]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119874_ward pope ai.00_00_04_00.Still001.png"
+                    - generic:
+                      - generic:
+                        - generic: 1:30
+              - link "Why Pope Leo sees battle against AI as a holy matter" [ref=e682] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/pope-leo-ai-warning-vrtc
+                - generic:
+                  - generic: Why Pope Leo sees battle against AI as a holy matter
+            - listitem [ref=e683]:
+              - link "battery flight thumb.jpg 0:48" [ref=e684] [cursor=pointer]:
+                - /url: /2026/05/25/travel/video/flight-diverted-because-of-portable-battery-digvid-vrtc
+                - generic [ref=e686]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "battery flight thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:48
+              - link "Flight diverted because of portable battery" [ref=e687] [cursor=pointer]:
+                - /url: /2026/05/25/travel/video/flight-diverted-because-of-portable-battery-digvid-vrtc
+                - generic:
+                  - generic: Flight diverted because of portable battery
+            - listitem [ref=e688]:
+              - link "fntv.jpg 1:20" [ref=e689] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/protesters-agents-clash-new-jersey-ice-facility-hunger-strike-digvid-vrtc
+                - generic [ref=e691]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "fntv.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:20
+              - link "Chaos erupts during protest over hunger strike at ICE facility" [ref=e692] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/protesters-agents-clash-new-jersey-ice-facility-hunger-strike-digvid-vrtc
+                - generic:
+                  - generic: Chaos erupts during protest over hunger strike at ICE facility
+            - listitem [ref=e693]:
+              - link "119782_WXAPP_MtEverestAvalanche.00_00_01_23 THUMB CLN.jpg 2:30" [ref=e694] [cursor=pointer]:
+                - /url: /2026/05/25/weather/video/mount-everest-avalanche-vrtc
+                - generic [ref=e696]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119782_WXAPP_MtEverestAvalanche.00_00_01_23 THUMB CLN.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 2:30
+              - link "Climber braves boiling heat and snowy avalanche on quest to break Everest record" [ref=e697] [cursor=pointer]:
+                - /url: /2026/05/25/weather/video/mount-everest-avalanche-vrtc
+                - generic:
+                  - generic: Climber braves boiling heat and snowy avalanche on quest to break Everest record
+            - listitem [ref=e698]:
+              - link "119863_NYCaveRescue Clean VRTC Thumb.jpg 0:54" [ref=e699] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/man-trapped-cave-6-hours-digvid-vrtc
+                - generic [ref=e701]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119863_NYCaveRescue Clean VRTC Thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:54
+              - link "Man trapped in cave for 6 hours" [ref=e702] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/man-trapped-cave-6-hours-digvid-vrtc
+                - generic:
+                  - generic: Man trapped in cave for 6 hours
+            - listitem [ref=e703]:
+              - link "260525_Trump Memorial Day vrtc.00_00_08_11.Still001.jpg 0:40" [ref=e704] [cursor=pointer]:
+                - /url: /2026/05/25/politics/video/trump-arlington-13-killed-iran-war-vrtc
+                - generic [ref=e706]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "260525_Trump Memorial Day vrtc.00_00_08_11.Still001.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:40
+              - link "Trump honors 13 US service members killed in Iran war" [ref=e707] [cursor=pointer]:
+                - /url: /2026/05/25/politics/video/trump-arlington-13-killed-iran-war-vrtc
+                - generic:
+                  - generic: Trump honors 13 US service members killed in Iran war
+            - listitem [ref=e708]:
+              - link "119861_RobinsFordNest_vrtc THUMB clean0.jpg 0:33" [ref=e709] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/robin-nest-ford-truck-wheel-digvid-vrtc
+                - generic [ref=e711]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119861_RobinsFordNest_vrtc THUMB clean0.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:33
+              - link "Robin’s nest takes over Ford truck" [ref=e712] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/robin-nest-ford-truck-wheel-digvid-vrtc
+                - generic:
+                  - generic: Robin’s nest takes over Ford truck
+            - listitem [ref=e713]:
+              - 'link "TEHRAN, IRAN (MAY 25, 2026) PEOPLE WALKING PAST GRAFFITI ON WALL READING (English and Farsi): \"DOWN WITH USA\" 1:50" [ref=e714] [cursor=pointer]':
+                - /url: /2026/05/25/world/video/us-iran-deal-state-media-victory-vrtc
+                - generic [ref=e716]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'img "TEHRAN, IRAN (MAY 25, 2026) PEOPLE WALKING PAST GRAFFITI ON WALL READING (English and Farsi): \"DOWN WITH USA\""'
+                    - generic:
+                      - generic:
+                        - generic: 1:50
+              - link "How Iran state media is claiming victory over the US" [ref=e717] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/us-iran-deal-state-media-victory-vrtc
+                - generic:
+                  - generic: How Iran state media is claiming victory over the US
+            - listitem [ref=e718]:
+              - link "119857_PopeLeoAI vrtc cln thumb.jpg 0:53" [ref=e719] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/pope-leo-artificial-intelligence-disarm-digvid-vrtc
+                - generic [ref=e721]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119857_PopeLeoAI vrtc cln thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:53
+              - link "Pope calls for AI to be ‘disarmed’" [ref=e722] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/pope-leo-artificial-intelligence-disarm-digvid-vrtc
+                - generic:
+                  - generic: Pope calls for AI to be ‘disarmed’
+            - listitem [ref=e723]:
+              - link "119853_EnhancedGames_vrtc THUMB clean0.jpg 1:20" [ref=e724] [cursor=pointer]:
+                - /url: /2026/05/25/sport/video/enhanced-games-athletes-compete-yeung-digvid-vrtc
+                - generic [ref=e726]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119853_EnhancedGames_vrtc THUMB clean0.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:20
+              - link "Athletes compete on performance-enhancing drugs" [ref=e727] [cursor=pointer]:
+                - /url: /2026/05/25/sport/video/enhanced-games-athletes-compete-yeung-digvid-vrtc
+                - generic:
+                  - generic: Athletes compete on performance-enhancing drugs
+            - listitem [ref=e728]:
+              - link "Mexico Mural Clean Thumb.png 0:43" [ref=e729] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/mexicos-world-cup-mural-sets-record-digvid-vrtc
+                - generic [ref=e731]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Mexico Mural Clean Thumb.png"
+                    - generic:
+                      - generic:
+                        - generic: 0:43
+              - link "Mexico’s World Cup mural sets record" [ref=e732] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/mexicos-world-cup-mural-sets-record-digvid-vrtc
+                - generic:
+                  - generic: Mexico’s World Cup mural sets record
+            - listitem [ref=e733]:
+              - link "thumbnail disneyland chemical tank 1 vrtc.jpg 1:07" [ref=e734] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/disneyland-visitors-california-damaged-toxic-tank-vrtc
+                - generic [ref=e736]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "thumbnail disneyland chemical tank 1 vrtc.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:07
+              - link "Should Disneyland visitors worry about toxic leak?" [ref=e737] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/disneyland-visitors-california-damaged-toxic-tank-vrtc
+                - generic:
+                  - generic: Should Disneyland visitors worry about toxic leak?
+            - listitem [ref=e738]:
+              - link "Pope Leo XIV waves to the crowd as he arrives in the popemobile during the weekly general audience at St Peter's Square in the Vatican on May 20, 2026. (Photo by TIZIANA FABI / AFP via Getty Images) 1:11" [ref=e739] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/pope-ai-document-vrtc
+                - generic [ref=e741]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Pope Leo XIV waves to the crowd as he arrives in the popemobile during the weekly general audience at St Peter's Square in the Vatican on May 20, 2026. (Photo by TIZIANA FABI / AFP via Getty Images)"
+                    - generic:
+                      - generic:
+                        - generic: 1:11
+              - link "Pope takes on AI in first major document" [ref=e742] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/pope-ai-document-vrtc
+                - generic:
+                  - generic: Pope takes on AI in first major document
+            - listitem [ref=e743]:
+              - link "119850_TurkPoliceCHP_vert_thumbnail_CLEAN.jpg 0:57" [ref=e744] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/ozgur-ozel-turkey-police-storm-opposition-party-office-hnk-vrtc-digvid
+                - generic [ref=e746]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119850_TurkPoliceCHP_vert_thumbnail_CLEAN.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:57
+              - link "Police storm opposition party headquarters in Turkey" [ref=e747] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/ozgur-ozel-turkey-police-storm-opposition-party-office-hnk-vrtc-digvid
+                - generic:
+                  - generic: Police storm opposition party headquarters in Turkey
+            - listitem [ref=e748]:
+              - link "119851_AltanticBeachCrush_Vertical_Clean_Thumb.jpg 0:29" [ref=e749] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/crowd-surge-leaves-at-least-19-injured-in-south-carolina-digvid-vrtc-hnk
+                - generic [ref=e751]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119851_AltanticBeachCrush_Vertical_Clean_Thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:29
+              - link "Crowd surge leaves at least 19 injured in South Carolina" [ref=e752] [cursor=pointer]:
+                - /url: /2026/05/25/us/video/crowd-surge-leaves-at-least-19-injured-in-south-carolina-digvid-vrtc-hnk
+                - generic:
+                  - generic: Crowd surge leaves at least 19 injured in South Carolina
+            - listitem [ref=e753]:
+              - link "119849_NascarhonorsKyleBusch vrtc.jpg 1:21" [ref=e754] [cursor=pointer]:
+                - /url: /2026/05/25/sport/video/nascar-honors-kyle-busch-rafael-romo-vrtc-digvid
+                - generic [ref=e756]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119849_NascarhonorsKyleBusch vrtc.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:21
+              - link "NASCAR honors Kyle Busch at Charlotte Motor Speedway" [ref=e757] [cursor=pointer]:
+                - /url: /2026/05/25/sport/video/nascar-honors-kyle-busch-rafael-romo-vrtc-digvid
+                - generic:
+                  - generic: NASCAR honors Kyle Busch at Charlotte Motor Speedway
+            - listitem [ref=e758]:
+              - link "vrtc_gisele_pelicot.00_00_39_22.Still002.jpg 0:37" [ref=e759] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/gisele-pelicot-falls-in-love-again-hnk-digvid-vrtc
+                - generic [ref=e761]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "vrtc_gisele_pelicot.00_00_39_22.Still002.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:37
+              - link "Gisèle Pelicot falls in love again" [ref=e762] [cursor=pointer]:
+                - /url: /2026/05/25/world/video/gisele-pelicot-falls-in-love-again-hnk-digvid-vrtc
+                - generic:
+                  - generic: Gisèle Pelicot falls in love again
+            - listitem [ref=e763]:
+              - link "119049_JapanEdoRun_Vertical_Clean_Thumb_2.jpg 1:42" [ref=e764] [cursor=pointer]:
+                - /url: /2026/05/24/travel/video/japanese-edo-style-running-goes-viral-digvid-vrtc-hnk
+                - generic [ref=e766]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119049_JapanEdoRun_Vertical_Clean_Thumb_2.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:42
+              - link "Japanese ‘Edo-style’ running goes viral" [ref=e767] [cursor=pointer]:
+                - /url: /2026/05/24/travel/video/japanese-edo-style-running-goes-viral-digvid-vrtc-hnk
+                - generic:
+                  - generic: Japanese ‘Edo-style’ running goes viral
+            - listitem [ref=e768]:
+              - link "trump no rush thumb.jpg 1:09" [ref=e769] [cursor=pointer]:
+                - /url: /2026/05/24/politics/video/trump-says-us-not-in-a-rush-to-make-a-deal-with-iran-digvid-vrtc
+                - generic [ref=e771]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "trump no rush thumb.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:09
+              - link "Trump says US not in a rush to make a deal with Iran" [ref=e772] [cursor=pointer]:
+                - /url: /2026/05/24/politics/video/trump-says-us-not-in-a-rush-to-make-a-deal-with-iran-digvid-vrtc
+                - generic:
+                  - generic: Trump says US not in a rush to make a deal with Iran
+            - listitem [ref=e773]:
+              - link "119845_cali evacuees Clean Thumbnail vrtc0.jpg 1:25" [ref=e774] [cursor=pointer]:
+                - /url: /2026/05/24/us/video/california-residents-displaced-toxic-chemical-leak-vrtc
+                - generic [ref=e776]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119845_cali evacuees Clean Thumbnail vrtc0.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 1:25
+              - link "California residents displaced by toxic chemical leak speak out" [ref=e777] [cursor=pointer]:
+                - /url: /2026/05/24/us/video/california-residents-displaced-toxic-chemical-leak-vrtc
+                - generic:
+                  - generic: California residents displaced by toxic chemical leak speak out
+            - listitem [ref=e778]:
+              - link "119847_HKBunScramblingCLEAN.00_00_01_28.Still001.jpg 0:40" [ref=e779] [cursor=pointer]:
+                - /url: /2026/05/24/world/video/hk-bun-scrambling-vrtc-digvid
+                - generic [ref=e781]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119847_HKBunScramblingCLEAN.00_00_01_28.Still001.jpg"
+                    - generic:
+                      - generic:
+                        - generic: 0:40
+              - link "Contestants scramble for buns in Hong Kong competition" [ref=e782] [cursor=pointer]:
+                - /url: /2026/05/24/world/video/hk-bun-scrambling-vrtc-digvid
+                - generic:
+                  - generic: Contestants scramble for buns in Hong Kong competition
+            - listitem [ref=e783]:
+              - link "119846_MOSKyleBusch CLEAN Thumbnail.png 1:01" [ref=e784] [cursor=pointer]:
+                - /url: /2026/05/24/sport/video/kyle-busch-fans-nascar-digvid-vrtc
+                - generic [ref=e786]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "119846_MOSKyleBusch CLEAN Thumbnail.png"
+                    - generic:
+                      - generic:
+                        - generic: 1:01
+              - link "Emotional Kyle Busch fans speak on the driver’s legacy" [ref=e787] [cursor=pointer]:
+                - /url: /2026/05/24/sport/video/kyle-busch-fans-nascar-digvid-vrtc
+                - generic:
+                  - generic: Emotional Kyle Busch fans speak on the driver’s legacy
+        - heading "Paid Content" [level=2] [ref=e827]
+        - heading "More from CNN" [level=2] [ref=e830]
+        - heading "Paid Partner Content" [level=2] [ref=e844]
+        - generic [ref=e848]:
+          - heading "CNN Games + Quizzes" [level=2] [ref=e850]
+          - list [ref=e853]:
+            - listitem [ref=e854]:
+              - link "CNN Games card_Sudoku.jpg Sudoku" [ref=e855] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-sudoku
+                - generic [ref=e857]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_Sudoku.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Sudoku
+              - link "A cross-number crossword that will challenge your brain" [ref=e858] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-sudoku
+                - generic [ref=e860]: ": A cross-number crossword that will challenge your brain"
+            - listitem [ref=e861]:
+              - link "CNN Games card_Sudoblock.jpg Sudoblock" [ref=e862] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/sudoblock?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e864]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_Sudoblock.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Sudoblock
+              - link "Sudoku + Blocks = addictive tile-matching puzzle" [ref=e865] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/sudoblock?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e867]: ": Sudoku + Blocks = addictive tile-matching puzzle"
+            - listitem [ref=e868]:
+              - link "CNN Games card_Crossword.jpg Today's crossword" [ref=e869] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-crossword?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e871]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_Crossword.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Today's crossword
+              - link "No pencil or eraser required" [ref=e872] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/daily-crossword?utm_source=games_acq_web_homepage_morezone
+                - generic [ref=e874]: ": No pencil or eraser required"
+            - listitem [ref=e875]:
+              - link "CNN Games card_JumbleCrossword.jpg Jumble Crossword" [ref=e876] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/jumble-crossword-daily
+                - generic [ref=e878]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CNN Games card_JumbleCrossword.jpg"
+                    - generic:
+                      - generic:
+                        - generic: Jumble Crossword
+              - link "Test your smarts with this scrambled word game" [ref=e879] [cursor=pointer]:
+                - /url: https://www.cnn.com/games/play/jumble-crossword-daily
+                - generic [ref=e881]: ": Test your smarts with this scrambled word game"
+        - heading "In case you missed it" [level=2] [ref=e885]
+    - contentinfo [ref=e894]:
+      - generic [ref=e895]:
+        - search [ref=e897]:
+          - textbox "Search" [ref=e898]:
+            - /placeholder: Search CNN...
+          - button "Submit" [ref=e899]
+        - navigation [ref=e901]:
+          - list [ref=e902]:
+            - listitem [ref=e903]:
+              - link "US" [ref=e904] [cursor=pointer]:
+                - /url: https://www.cnn.com/us
+              - list [ref=e905]:
+                - listitem [ref=e906]:
+                  - link "US Crime & Justice" [ref=e907] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/crime-and-justice
+                    - text: Crime & Justice
+                - listitem [ref=e908]:
+                  - link "US Immigration" [ref=e909] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/immigration
+                    - text: Immigration
+                - listitem [ref=e910]:
+                  - link "US Education" [ref=e911] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/education
+                    - text: Education
+                - listitem [ref=e912]:
+                  - link "US Transportation" [ref=e913] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/transportation
+                    - text: Transportation
+                - listitem [ref=e914]:
+                  - link "US Race & Identity" [ref=e915] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/race-and-identity
+                    - text: Race & Identity
+            - listitem [ref=e916]:
+              - link "World" [ref=e917] [cursor=pointer]:
+                - /url: https://www.cnn.com/world
+              - list [ref=e918]:
+                - listitem [ref=e919]:
+                  - link "World Africa" [ref=e920] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/africa
+                    - text: Africa
+                - listitem [ref=e921]:
+                  - link "World Americas" [ref=e922] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/americas
+                    - text: Americas
+                - listitem [ref=e923]:
+                  - link "World Asia" [ref=e924] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/asia
+                    - text: Asia
+                - listitem [ref=e925]:
+                  - link "World Australia" [ref=e926] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/australia
+                    - text: Australia
+                - listitem [ref=e927]:
+                  - link "World China" [ref=e928] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/china
+                    - text: China
+                - listitem [ref=e929]:
+                  - link "World Europe" [ref=e930] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/europe
+                    - text: Europe
+                - listitem [ref=e931]:
+                  - link "World India" [ref=e932] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/india
+                    - text: India
+                - listitem [ref=e933]:
+                  - link "World Middle East" [ref=e934] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/middle-east
+                    - text: Middle East
+                - listitem [ref=e935]:
+                  - link "World United Kingdom" [ref=e936] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/united-kingdom
+                    - text: United Kingdom
+            - listitem [ref=e937]:
+              - link "Politics" [ref=e938] [cursor=pointer]:
+                - /url: https://www.cnn.com/politics
+              - list [ref=e939]:
+                - listitem [ref=e940]:
+                  - link "Politics Elections 2026" [ref=e941] [cursor=pointer]:
+                    - /url: https://www.cnn.com/election/2026
+                    - text: Elections 2026
+                - listitem [ref=e942]:
+                  - link "Politics Trump" [ref=e943] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/president-donald-trump-47
+                    - text: Trump
+                - listitem [ref=e944]:
+                  - link "Politics Facts First" [ref=e945] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/fact-check
+                    - text: Facts First
+                - listitem [ref=e946]:
+                  - link "Politics CNN Polls" [ref=e947] [cursor=pointer]:
+                    - /url: https://www.cnn.com/polling
+                    - text: CNN Polls
+                - listitem [ref=e948]:
+                  - link "Politics Redistricting Tracker" [ref=e949] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/state-redistricting-maps-vis/index.html
+                    - text: Redistricting Tracker
+                - listitem [ref=e950]:
+                  - link "Politics Epstein Files" [ref=e951] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/epstein-files
+                    - text: Epstein Files
+            - listitem [ref=e952]:
+              - link "Business" [ref=e953] [cursor=pointer]:
+                - /url: https://www.cnn.com/business
+              - list [ref=e954]:
+                - listitem [ref=e955]:
+                  - link "Business Tech" [ref=e956] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/tech
+                    - text: Tech
+                - listitem [ref=e957]:
+                  - link "Business Media" [ref=e958] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/media
+                    - text: Media
+                - listitem [ref=e959]:
+                  - link "Business Calculators" [ref=e960] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/financial-calculators
+                    - text: Calculators
+                - listitem [ref=e961]:
+                  - link "Business Videos" [ref=e962] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/videos
+                    - text: Videos
+            - listitem [ref=e963]:
+              - link "Markets" [ref=e964] [cursor=pointer]:
+                - /url: https://www.cnn.com/markets
+              - list [ref=e965]:
+                - listitem [ref=e966]:
+                  - link "Markets Pre-markets" [ref=e967] [cursor=pointer]:
+                    - /url: https://www.cnn.com/markets/premarkets
+                    - text: Pre-markets
+                - listitem [ref=e968]:
+                  - link "Markets After-Hours" [ref=e969] [cursor=pointer]:
+                    - /url: https://www.cnn.com/markets/after-hours
+                    - text: After-Hours
+                - listitem [ref=e970]:
+                  - link "Markets Fear & Greed" [ref=e971] [cursor=pointer]:
+                    - /url: https://www.cnn.com/markets/fear-and-greed
+                    - text: Fear & Greed
+                - listitem [ref=e972]:
+                  - link "Markets Investing" [ref=e973] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/investing
+                    - text: Investing
+                - listitem [ref=e974]:
+                  - link "Markets Markets Now" [ref=e975] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/markets-now
+                    - text: Markets Now
+                - listitem [ref=e976]:
+                  - link "Markets Nightcap" [ref=e977] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/markets/nightcap
+                    - text: Nightcap
+            - listitem [ref=e978]:
+              - link "Health" [ref=e979] [cursor=pointer]:
+                - /url: https://www.cnn.com/health
+              - list [ref=e980]:
+                - listitem [ref=e981]:
+                  - link "Health Life, But Better" [ref=e982] [cursor=pointer]:
+                    - /url: https://www.cnn.com/interactive/life-but-better/
+                    - text: Life, But Better
+                - listitem [ref=e983]:
+                  - link "Health Fitness" [ref=e984] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/fitness
+                    - text: Fitness
+                - listitem [ref=e985]:
+                  - link "Health Food" [ref=e986] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/food
+                    - text: Food
+                - listitem [ref=e987]:
+                  - link "Health Sleep" [ref=e988] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/sleep
+                    - text: Sleep
+                - listitem [ref=e989]:
+                  - link "Health Mindfulness" [ref=e990] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/mindfulness
+                    - text: Mindfulness
+                - listitem [ref=e991]:
+                  - link "Health Relationships" [ref=e992] [cursor=pointer]:
+                    - /url: https://www.cnn.com/health/life-but-better/relationships
+                    - text: Relationships
+            - listitem [ref=e993]:
+              - link "CNN Underscored" [ref=e994] [cursor=pointer]:
+                - /url: https://www.cnn.com/cnn-underscored
+              - list [ref=e995]:
+                - listitem [ref=e996]:
+                  - link "CNN Underscored Electronics" [ref=e997] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/electronics
+                    - text: Electronics
+                - listitem [ref=e998]:
+                  - link "CNN Underscored Fashion" [ref=e999] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/fashion
+                    - text: Fashion
+                - listitem [ref=e1000]:
+                  - link "CNN Underscored Beauty" [ref=e1001] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/beauty
+                    - text: Beauty
+                - listitem [ref=e1002]:
+                  - link "CNN Underscored Health & Fitness" [ref=e1003] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/health-fitness
+                    - text: Health & Fitness
+                - listitem [ref=e1004]:
+                  - link "CNN Underscored Home" [ref=e1005] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/home
+                    - text: Home
+                - listitem [ref=e1006]:
+                  - link "CNN Underscored Reviews" [ref=e1007] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/reviews
+                    - text: Reviews
+                - listitem [ref=e1008]:
+                  - link "CNN Underscored Deals" [ref=e1009] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/deals
+                    - text: Deals
+                - listitem [ref=e1010]:
+                  - link "CNN Underscored Money" [ref=e1011] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/money
+                    - text: Money
+                - listitem [ref=e1012]:
+                  - link "CNN Underscored Gifts" [ref=e1013] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/gifts
+                    - text: Gifts
+                - listitem [ref=e1014]:
+                  - link "CNN Underscored Travel" [ref=e1015] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/travel
+                    - text: Travel
+                - listitem [ref=e1016]:
+                  - link "CNN Underscored Outdoors" [ref=e1017] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/outdoors
+                    - text: Outdoors
+                - listitem [ref=e1018]:
+                  - link "CNN Underscored Pets" [ref=e1019] [cursor=pointer]:
+                    - /url: https://www.cnn.com/cnn-underscored/pets
+                    - text: Pets
+            - listitem [ref=e1020]:
+              - link "Entertainment" [ref=e1021] [cursor=pointer]:
+                - /url: https://www.cnn.com/entertainment
+              - list [ref=e1022]:
+                - listitem [ref=e1023]:
+                  - link "Entertainment Movies" [ref=e1024] [cursor=pointer]:
+                    - /url: https://www.cnn.com/entertainment/movies
+                    - text: Movies
+                - listitem [ref=e1025]:
+                  - link "Entertainment Television" [ref=e1026] [cursor=pointer]:
+                    - /url: https://www.cnn.com/entertainment/tv-shows
+                    - text: Television
+                - listitem [ref=e1027]:
+                  - link "Entertainment Celebrity" [ref=e1028] [cursor=pointer]:
+                    - /url: https://www.cnn.com/entertainment/celebrities
+                    - text: Celebrity
+            - listitem [ref=e1029]:
+              - link "Tech" [ref=e1030] [cursor=pointer]:
+                - /url: https://www.cnn.com/business/tech
+              - list [ref=e1031]:
+                - listitem [ref=e1032]:
+                  - link "Tech Innovate" [ref=e1033] [cursor=pointer]:
+                    - /url: https://www.cnn.com/business/tech/innovate
+                    - text: Innovate
+            - listitem [ref=e1034]:
+              - link "Style" [ref=e1035] [cursor=pointer]:
+                - /url: https://www.cnn.com/style
+              - list [ref=e1036]:
+                - listitem [ref=e1037]:
+                  - link "Style Arts" [ref=e1038] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/arts
+                    - text: Arts
+                - listitem [ref=e1039]:
+                  - link "Style Design" [ref=e1040] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/design
+                    - text: Design
+                - listitem [ref=e1041]:
+                  - link "Style Fashion" [ref=e1042] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/fashion
+                    - text: Fashion
+                - listitem [ref=e1043]:
+                  - link "Style Architecture" [ref=e1044] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/architecture
+                    - text: Architecture
+                - listitem [ref=e1045]:
+                  - link "Style Luxury" [ref=e1046] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/luxury
+                    - text: Luxury
+                - listitem [ref=e1047]:
+                  - link "Style Beauty" [ref=e1048] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/beauty
+                    - text: Beauty
+                - listitem [ref=e1049]:
+                  - link "Style Video" [ref=e1050] [cursor=pointer]:
+                    - /url: https://www.cnn.com/style/videos
+                    - text: Video
+            - listitem [ref=e1051]:
+              - link "Travel" [ref=e1052] [cursor=pointer]:
+                - /url: https://www.cnn.com/travel
+              - list [ref=e1053]:
+                - listitem [ref=e1054]:
+                  - link "Travel Destinations" [ref=e1055] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/destinations
+                    - text: Destinations
+                - listitem [ref=e1056]:
+                  - link "Travel Food & Drink" [ref=e1057] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/food-and-drink
+                    - text: Food & Drink
+                - listitem [ref=e1058]:
+                  - link "Travel Stay" [ref=e1059] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/stay
+                    - text: Stay
+                - listitem [ref=e1060]:
+                  - link "Travel News" [ref=e1061] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/news
+                    - text: News
+                - listitem [ref=e1062]:
+                  - link "Travel Videos" [ref=e1063] [cursor=pointer]:
+                    - /url: https://www.cnn.com/travel/videos
+                    - text: Videos
+            - listitem [ref=e1064]:
+              - link "Sports" [ref=e1065] [cursor=pointer]:
+                - /url: https://www.cnn.com/sports
+              - list [ref=e1066]:
+                - listitem [ref=e1067]:
+                  - link "Sports NFL" [ref=e1068] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/nfl
+                    - text: NFL
+                - listitem [ref=e1069]:
+                  - link "Sports NBA" [ref=e1070] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/nba
+                    - text: NBA
+                - listitem [ref=e1071]:
+                  - link "Sports MLB" [ref=e1072] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/mlb
+                    - text: MLB
+                - listitem [ref=e1073]:
+                  - link "Sports WNBA" [ref=e1074] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/wnba
+                    - text: WNBA
+                - listitem [ref=e1075]:
+                  - link "Sports Golf" [ref=e1076] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/golf
+                    - text: Golf
+                - listitem [ref=e1077]:
+                  - link "Sports Soccer" [ref=e1078] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/soccer
+                    - text: Soccer
+                - listitem [ref=e1079]:
+                  - link "Sports Tennis" [ref=e1080] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/tennis
+                    - text: Tennis
+                - listitem [ref=e1081]:
+                  - link "Sports Motorsport" [ref=e1082] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/motorsport
+                    - text: Motorsport
+                - listitem [ref=e1083]:
+                  - link "Sports College Sports" [ref=e1084] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/college-sports
+                    - text: College Sports
+                - listitem [ref=e1085]:
+                  - link "Sports Olympics" [ref=e1086] [cursor=pointer]:
+                    - /url: https://www.cnn.com/sport/milan-cortina-winter-olympics-2026
+                    - text: Olympics
+                - listitem [ref=e1087]:
+                  - link "Sports Bleacher Report" [ref=e1088] [cursor=pointer]:
+                    - /url: https://bleacherreport.com/
+                    - text: Bleacher Report
+            - listitem [ref=e1089]:
+              - link "Science" [ref=e1090] [cursor=pointer]:
+                - /url: https://www.cnn.com/science
+              - list [ref=e1091]:
+                - listitem [ref=e1092]:
+                  - link "Science Space" [ref=e1093] [cursor=pointer]:
+                    - /url: https://www.cnn.com/science/space
+                    - text: Space
+                - listitem [ref=e1094]:
+                  - link "Science Life" [ref=e1095] [cursor=pointer]:
+                    - /url: https://www.cnn.com/science/life
+                    - text: Life
+                - listitem [ref=e1096]:
+                  - link "Science Unearthed" [ref=e1097] [cursor=pointer]:
+                    - /url: https://www.cnn.com/science/unearthed
+                    - text: Unearthed
+            - listitem [ref=e1098]:
+              - link "Climate" [ref=e1099] [cursor=pointer]:
+                - /url: https://www.cnn.com/climate
+              - list [ref=e1100]:
+                - listitem [ref=e1101]:
+                  - link "Climate Solutions" [ref=e1102] [cursor=pointer]:
+                    - /url: https://www.cnn.com/climate/solutions
+                    - text: Solutions
+                - listitem [ref=e1103]:
+                  - link "Climate Weather" [ref=e1104] [cursor=pointer]:
+                    - /url: https://www.cnn.com/weather
+                    - text: Weather
+            - listitem [ref=e1105]:
+              - link "Weather" [ref=e1106] [cursor=pointer]:
+                - /url: https://www.cnn.com/weather
+              - list [ref=e1107]:
+                - listitem [ref=e1108]:
+                  - link "Weather Video" [ref=e1109] [cursor=pointer]:
+                    - /url: https://www.cnn.com/weather/video
+                    - text: Video
+                - listitem [ref=e1110]:
+                  - link "Weather Climate" [ref=e1111] [cursor=pointer]:
+                    - /url: https://www.cnn.com/climate
+                    - text: Climate
+            - listitem [ref=e1112]:
+              - link "World Cup 2026" [ref=e1113] [cursor=pointer]:
+                - /url: https://www.cnn.com/sport/fifa-world-cup
+              - list
+            - listitem [ref=e1114]:
+              - link "Ukraine-Russia War" [ref=e1115] [cursor=pointer]:
+                - /url: https://www.cnn.com/world/europe/ukraine
+              - list
+            - listitem [ref=e1116]:
+              - link "Israel-Hamas War" [ref=e1117] [cursor=pointer]:
+                - /url: https://www.cnn.com/world/middleeast/israel
+              - list
+            - listitem [ref=e1118]:
+              - link "Watch" [ref=e1119] [cursor=pointer]:
+                - /url: https://www.cnn.com/watch
+              - list [ref=e1120]:
+                - listitem [ref=e1121]:
+                  - link "Watch Featured" [ref=e1122] [cursor=pointer]:
+                    - /url: https://www.cnn.com/watch
+                    - text: Featured
+                - listitem [ref=e1123]:
+                  - link "Watch Shows & Films" [ref=e1124] [cursor=pointer]:
+                    - /url: https://www.cnn.com/watch#shows-films
+                    - text: Shows & Films
+                - listitem [ref=e1125]:
+                  - link "Watch Network TV" [ref=e1126] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos/live
+                    - text: Network TV
+                - listitem [ref=e1127]:
+                  - link "Watch Clips" [ref=e1128] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos
+                    - text: Clips
+                - listitem [ref=e1129]:
+                  - link "Watch CNN Headlines" [ref=e1130] [cursor=pointer]:
+                    - /url: https://www.cnn.com/videos/fast/cnn-headlines
+                    - text: CNN Headlines
+                - listitem [ref=e1131]:
+                  - link "Watch Shows A-Z" [ref=e1132] [cursor=pointer]:
+                    - /url: https://www.cnn.com/tv/all-shows
+                    - text: Shows A-Z
+                - listitem [ref=e1133]:
+                  - link "Watch CNN 10" [ref=e1134] [cursor=pointer]:
+                    - /url: https://www.cnn10.com
+                    - text: CNN 10
+                - listitem [ref=e1135]:
+                  - link "Watch CNN TV Schedule" [ref=e1136] [cursor=pointer]:
+                    - /url: https://www.cnn.com/tv/schedule/cnn
+                    - text: CNN TV Schedule
+            - listitem [ref=e1137]:
+              - link "Listen" [ref=e1138] [cursor=pointer]:
+                - /url: https://www.cnn.com/audio
+              - list [ref=e1139]:
+                - listitem [ref=e1140]:
+                  - link "Listen All There Is with Anderson Cooper" [ref=e1141] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/all-there-is-with-anderson-cooper
+                    - text: All There Is with Anderson Cooper
+                - listitem [ref=e1142]:
+                  - link "Listen Chasing Life with Dr. Sanjay Gupta" [ref=e1143] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/chasing-life
+                    - text: Chasing Life with Dr. Sanjay Gupta
+                - listitem [ref=e1144]:
+                  - link "Listen The Assignment with Audie Cornish" [ref=e1145] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/the-assignment
+                    - text: The Assignment with Audie Cornish
+                - listitem [ref=e1146]:
+                  - link "Listen Terms of Service with Clare Duffy" [ref=e1147] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy
+                    - text: Terms of Service with Clare Duffy
+                - listitem [ref=e1148]:
+                  - link "Listen CNN 5 Things" [ref=e1149] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio/podcasts/5-things
+                    - text: CNN 5 Things
+                - listitem [ref=e1150]:
+                  - link "Listen All CNN Podcasts" [ref=e1151] [cursor=pointer]:
+                    - /url: https://www.cnn.com/audio
+                    - text: All CNN Podcasts
+            - listitem [ref=e1152]:
+              - link "Games" [ref=e1153] [cursor=pointer]:
+                - /url: https://www.cnn.com/games
+              - list [ref=e1154]:
+                - listitem [ref=e1155]:
+                  - link "Games Daily Crossword" [ref=e1156] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/cnn-crossword
+                    - text: Daily Crossword
+                - listitem [ref=e1157]:
+                  - link "Games Jumble Crossword" [ref=e1158] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/jumble-crossword-daily
+                    - text: Jumble Crossword
+                - listitem [ref=e1159]:
+                  - link "Games Photo Shuffle" [ref=e1160] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/photo-shuffle
+                    - text: Photo Shuffle
+                - listitem [ref=e1161]:
+                  - link "Games Sudoblock" [ref=e1162] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/sudoblock
+                    - text: Sudoblock
+                - listitem [ref=e1163]:
+                  - link "Games Sudoku" [ref=e1164] [cursor=pointer]:
+                    - /url: https://www.cnn.com/games/play/daily-sudoku
+                    - text: Sudoku
+                - listitem [ref=e1165]:
+                  - link "Games 5 Things Quiz" [ref=e1166] [cursor=pointer]:
+                    - /url: https://cnn.it/5thingsquiz
+                    - text: 5 Things Quiz
+            - listitem [ref=e1167]:
+              - link "Memorial Day Sales" [ref=e1168] [cursor=pointer]:
+                - /url: https://www.cnn.com/cnn-underscored/deals/memorial-day
+              - list
+            - listitem [ref=e1169]:
+              - link "About CNN" [ref=e1170] [cursor=pointer]:
+                - /url: https://www.cnn.com/about
+              - list [ref=e1171]:
+                - listitem [ref=e1172]:
+                  - link "About CNN Subscribe" [ref=e1173] [cursor=pointer]:
+                    - /url: https://www.cnn.com/subscription?source=sub_web_footersubnav-link
+                    - text: Subscribe
+                - listitem [ref=e1174]:
+                  - link "About CNN Photos" [ref=e1175] [cursor=pointer]:
+                    - /url: https://www.cnn.com/world/photos
+                    - text: Photos
+                - listitem [ref=e1176]:
+                  - link "About CNN Investigations" [ref=e1177] [cursor=pointer]:
+                    - /url: https://www.cnn.com/us/cnn-investigates
+                    - text: Investigations
+                - listitem [ref=e1178]:
+                  - link "About CNN CNN Profiles" [ref=e1179] [cursor=pointer]:
+                    - /url: https://www.cnn.com/profiles
+                    - text: CNN Profiles
+                - listitem [ref=e1180]:
+                  - link "About CNN CNN Leadership" [ref=e1181] [cursor=pointer]:
+                    - /url: https://www.cnn.com/profiles/cnn-leadership
+                    - text: CNN Leadership
+                - listitem [ref=e1182]:
+                  - link "About CNN CNN Newsletters" [ref=e1183] [cursor=pointer]:
+                    - /url: https://www.cnn.com/newsletters
+                    - text: CNN Newsletters
+                - listitem [ref=e1184]:
+                  - link "About CNN Work for CNN" [ref=e1185] [cursor=pointer]:
+                    - /url: https://careers.wbd.com/cnnjobs
+                    - text: Work for CNN
+        - separator [ref=e1186]
+        - generic [ref=e1187]:
+          - link "CNN logo" [ref=e1190] [cursor=pointer]:
+            - /url: https://www.cnn.com
+            - img [ref=e1192]
+          - generic [ref=e1198]:
+            - link "Video" [ref=e1199] [cursor=pointer]:
+              - /url: https://www.cnn.com/watch
+              - text: Watch
+            - link "Audio" [ref=e1200] [cursor=pointer]:
+              - /url: https://www.cnn.com/audio
+              - text: Listen
+            - separator [ref=e1201]
+            - link "Subscribe Button" [ref=e1202] [cursor=pointer]: Subscribe
+            - navigation "User Account Nav" [ref=e1204]:
+              - link "User Account Log In Button" [ref=e1206] [cursor=pointer]: Sign in
+            - generic [ref=e1207]:
+              - generic [ref=e1208]:
+                - generic [ref=e1209]: Follow CNN
+                - list [ref=e1210]:
+                  - listitem [ref=e1211]:
+                    - link "Visit us on Facebook" [ref=e1212] [cursor=pointer]:
+                      - /url: https://facebook.com/CNN
+                      - img [ref=e1213]
+                  - listitem [ref=e1215]:
+                    - link "Visit us on X" [ref=e1216] [cursor=pointer]:
+                      - /url: https://twitter.com/CNN
+                      - img [ref=e1217]
+                  - listitem [ref=e1219]:
+                    - link "Visit us on Instagram" [ref=e1220] [cursor=pointer]:
+                      - /url: https://instagram.com/CNN
+                      - img [ref=e1221]
+                  - listitem [ref=e1223]:
+                    - link "TikTok" [ref=e1224] [cursor=pointer]:
+                      - /url: https://www.tiktok.com/@cnn?lang=en
+                      - img "TikTok" [ref=e1225]
+                  - listitem [ref=e1227]:
+                    - link "LinkedIn" [ref=e1228] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/cnn
+                      - img "LinkedIn" [ref=e1229]
+                  - listitem [ref=e1231]:
+                    - link "Visit us on Threads" [ref=e1232] [cursor=pointer]:
+                      - /url: https://www.threads.com/@cnn
+                      - img [ref=e1233]
+              - separator [ref=e1236]
+              - generic [ref=e1237]:
+                - generic [ref=e1238]: Download the CNN app
+                - generic [ref=e1239]:
+                  - link "Download on Apple App Store" [ref=e1240] [cursor=pointer]:
+                    - /url: https://cnn.onelink.me/PVpf/q9j1odhf
+                    - img [ref=e1241]
+                  - link "Get it on Google Play" [ref=e1276] [cursor=pointer]:
+                    - /url: https://cnn.onelink.me/PVpf/43qg6lsp
+                    - img [ref=e1277]
+        - separator [ref=e1292]
+        - navigation [ref=e1293]:
+          - link "Terms of Use" [ref=e1294] [cursor=pointer]:
+            - /url: https://www.cnn.com/terms
+          - link "Privacy Policy" [ref=e1295] [cursor=pointer]:
+            - /url: https://www.cnn.com/privacy
+          - link "Do Not Sell Or Share My Personal Information" [ref=e1296] [cursor=pointer]:
+            - /url: "#"
+          - link "Ad Choices" [ref=e1297] [cursor=pointer]:
+            - /url: https://www.cnn.com/ad-choices
+          - link "Accessibility & CC" [ref=e1298] [cursor=pointer]:
+            - /url: https://www.cnn.com/accessibility
+          - link "About" [ref=e1299] [cursor=pointer]:
+            - /url: https://www.cnn.com/about
+          - link "Subscribe" [ref=e1300] [cursor=pointer]:
+            - /url: https://www.cnn.com/subscription?source=sub_web_footerlink-link
+          - link "Newsletters" [ref=e1301] [cursor=pointer]:
+            - /url: https://www.cnn.com/newsletters
+          - link "Transcripts" [ref=e1302] [cursor=pointer]:
+            - /url: https://www.cnn.com/transcripts
+          - link "Help Center" [ref=e1303] [cursor=pointer]:
+            - /url: https://help.cnn.com/
+        - paragraph [ref=e1304]:
+          - text: © 2026 Cable News Network. A Warner Bros. Discovery Company. All Rights Reserved.
+          - text: CNN Sans ™ & © 2016 Cable News Network.
+  - dialog [ref=e1306]:
+    - img [ref=e1307]
+    - heading [level=2] [ref=e1308]: Legal Terms and Privacy
+    - document [ref=e1309]:
+      - text: By clicking "Agree", you agree to the
+      - link [ref=e1310] [cursor=pointer]:
+        - /url: /terms
+        - text: Terms of Use
+      - text: and to the collection and use of your information by cookies and similar technologies, as set forth in our
+      - link [ref=e1311] [cursor=pointer]:
+        - /url: /privacy
+        - text: Privacy Policy
+      - text: . Accepting does not impact privacy choices you may have under state laws. Learn more in our
+      - link [ref=e1312] [cursor=pointer]:
+        - /url: /usstatesupplement
+        - text: US State Supplement
+      - text: .
+    - button [ref=e1313] [cursor=pointer]: Agree
+  - generic: "Yes"

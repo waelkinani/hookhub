@@ -1,0 +1,299 @@
+- generic [active] [ref=e1]:
+  - region "Discover & Use Claude Code Hooks" [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e7]: Open Source Claude Code Hooks
+        - heading "Discover & Use Claude Code Hooks" [level=1] [ref=e9]:
+          - text: Discover & Use Claude Code
+          - text: Hooks
+        - paragraph [ref=e10]: Browse community-built hooks that extend and automate your Claude Code workflows — all open source, all on GitHub.
+        - generic [ref=e11]:
+          - link "Browse Hooks" [ref=e12] [cursor=pointer]:
+            - /url: "#hooks"
+            - text: Browse Hooks
+            - img [ref=e13]
+          - link "Hook Docs ↗" [ref=e15] [cursor=pointer]:
+            - /url: https://docs.anthropic.com/en/docs/claude-code/hooks
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - generic [ref=e18]: 12+
+            - generic [ref=e19]: Hooks
+          - generic [ref=e20]:
+            - generic [ref=e21]: "8"
+            - generic [ref=e22]: Categories
+          - generic [ref=e23]:
+            - generic [ref=e24]: "5"
+            - generic [ref=e25]: Languages
+      - generic [ref=e28]: 🪝
+  - banner [ref=e29]:
+    - generic [ref=e30]:
+      - link "HookUp home" [ref=e31] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e32]: H
+        - text: HookUp
+      - generic [ref=e33]:
+        - img
+        - searchbox "Search hooks" [ref=e34]
+      - link "View on GitHub" [ref=e36] [cursor=pointer]:
+        - /url: https://github.com
+        - img [ref=e37]
+        - text: GitHub
+  - main [ref=e39]:
+    - region "Featured Hooks" [ref=e40]:
+      - generic [ref=e41]:
+        - img [ref=e42]
+        - heading "Featured Hooks" [level=2] [ref=e44]
+      - generic [ref=e45]:
+        - article "Claude Code Hooks Mastery by disler" [ref=e46] [cursor=pointer]:
+          - generic [ref=e47]: Featured
+          - generic [ref=e49]: Workflow Automation
+          - generic [ref=e50]:
+            - heading "Claude Code Hooks Mastery" [level=3] [ref=e51]
+            - paragraph [ref=e52]: Complete hook lifecycle implementation with deterministic control over Claude Code's behavior across all hook types.
+          - generic [ref=e53]:
+            - generic [ref=e54]: PRE_TOOL_USE
+            - generic [ref=e55]: POST_TOOL_USE
+            - generic [ref=e56]: USER_PROMPT_SUBMIT
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - generic [ref=e59]: Python
+              - generic [ref=e61]: "@disler"
+              - generic [ref=e62]:
+                - img [ref=e63]
+                - text: "312"
+            - link "View Claude Code Hooks Mastery on GitHub" [ref=e65]:
+              - /url: https://github.com/disler/claude-code-hooks-mastery
+              - text: GitHub
+              - img [ref=e66]
+        - article "Multi-Agent Observability by disler" [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]: Featured
+          - generic [ref=e71]: Monitoring & Observability
+          - generic [ref=e72]:
+            - heading "Multi-Agent Observability" [level=3] [ref=e73]
+            - paragraph [ref=e74]: Real-time tracking and visualization of multi-agent Claude Code sessions with structured event logging.
+          - generic [ref=e75]:
+            - generic [ref=e76]: PRE_TOOL_USE
+            - generic [ref=e77]: POST_TOOL_USE
+            - generic [ref=e78]: SUBAGENT_START
+            - generic [ref=e79]: SUBAGENT_STOP
+          - generic [ref=e80]:
+            - generic [ref=e81]:
+              - generic [ref=e82]: Python
+              - generic [ref=e84]: "@disler"
+              - generic [ref=e85]:
+                - img [ref=e86]
+                - text: "198"
+            - link "View Multi-Agent Observability on GitHub" [ref=e88]:
+              - /url: https://github.com/disler/claude-code-hooks-multi-agent-observability
+              - text: GitHub
+              - img [ref=e89]
+        - article "cchooks by GowayLee" [ref=e91] [cursor=pointer]:
+          - generic [ref=e92]: Featured
+          - generic [ref=e94]: Utilities & Helpers
+          - generic [ref=e95]:
+            - heading "cchooks" [level=3] [ref=e96]
+            - paragraph [ref=e97]: Lightweight Python SDK for building and managing Claude Code hooks with a clean declarative API.
+          - generic [ref=e98]:
+            - generic [ref=e99]: PRE_TOOL_USE
+            - generic [ref=e100]: POST_TOOL_USE
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - generic [ref=e103]: Python
+              - generic [ref=e105]: "@GowayLee"
+              - generic [ref=e106]:
+                - img [ref=e107]
+                - text: "145"
+            - link "View cchooks on GitHub" [ref=e109]:
+              - /url: https://github.com/GowayLee/cchooks
+              - text: GitHub
+              - img [ref=e110]
+        - article "Claude Code Hooks SDK by beyondcode" [ref=e112] [cursor=pointer]:
+          - generic [ref=e113]: Featured
+          - generic [ref=e115]: Utilities & Helpers
+          - generic [ref=e116]:
+            - heading "Claude Code Hooks SDK" [level=3] [ref=e117]
+            - paragraph [ref=e118]: Laravel-inspired PHP SDK for Claude Code hooks — expressive, clean, and easy to extend.
+          - generic [ref=e119]:
+            - generic [ref=e120]: PRE_TOOL_USE
+            - generic [ref=e121]: POST_TOOL_USE
+            - generic [ref=e122]: NOTIFICATION
+          - generic [ref=e123]:
+            - generic [ref=e124]:
+              - generic [ref=e125]: PHP
+              - generic [ref=e127]: "@beyondcode"
+              - generic [ref=e128]:
+                - img [ref=e129]
+                - text: "87"
+            - link "View Claude Code Hooks SDK on GitHub" [ref=e131]:
+              - /url: https://github.com/beyondcode/claude-code-hooks-sdk
+              - text: GitHub
+              - img [ref=e132]
+        - article "ClaudeHub by claude-did-this" [ref=e134] [cursor=pointer]:
+          - generic [ref=e135]: Featured
+          - generic [ref=e137]: External Integration
+          - generic [ref=e138]:
+            - heading "ClaudeHub" [level=3] [ref=e139]
+            - paragraph [ref=e140]: GitHub webhook service that bridges Claude Code with GitHub events — auto-review PRs, triage issues, and more.
+          - generic [ref=e141]:
+            - generic [ref=e142]: POST_TOOL_USE
+            - generic [ref=e143]: NOTIFICATION
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - generic [ref=e146]: TypeScript
+              - generic [ref=e148]: "@claude-did-this"
+              - generic [ref=e149]:
+                - img [ref=e150]
+                - text: "231"
+            - link "View ClaudeHub on GitHub" [ref=e152]:
+              - /url: https://github.com/claude-did-this/claude-hub
+              - text: GitHub
+              - img [ref=e153]
+    - region "All Hooks" [ref=e155]:
+      - heading "All Hooks" [level=2] [ref=e156]
+      - generic [ref=e157]:
+        - article "HookGuard by secdev" [ref=e158] [cursor=pointer]:
+          - generic [ref=e160]: Security & Validation
+          - generic [ref=e161]:
+            - heading "HookGuard" [level=3] [ref=e162]
+            - paragraph [ref=e163]: Security-focused hook framework that validates and sandboxes Claude Code tool calls before execution.
+          - generic [ref=e165]: PRE_TOOL_USE
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e168]: Python
+              - generic [ref=e170]: "@secdev"
+              - generic [ref=e171]:
+                - img [ref=e172]
+                - text: "76"
+            - link "View HookGuard on GitHub" [ref=e174]:
+              - /url: https://github.com/example/hook-guard
+              - text: GitHub
+              - img [ref=e175]
+        - article "Hook Logger by devops-tools" [ref=e177] [cursor=pointer]:
+          - generic [ref=e179]: Monitoring & Observability
+          - generic [ref=e180]:
+            - heading "Hook Logger" [level=3] [ref=e181]
+            - paragraph [ref=e182]: Structured JSON logging for all Claude Code hook events. Drop-in and zero config.
+          - generic [ref=e183]:
+            - generic [ref=e184]: PRE_TOOL_USE
+            - generic [ref=e185]: POST_TOOL_USE
+            - generic [ref=e186]: STOP
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - generic [ref=e189]: TypeScript
+              - generic [ref=e191]: "@devops-tools"
+              - generic [ref=e192]:
+                - img [ref=e193]
+                - text: "54"
+            - link "View Hook Logger on GitHub" [ref=e195]:
+              - /url: https://github.com/example/hook-logger
+              - text: GitHub
+              - img [ref=e196]
+        - article "Slack Notifier Hook by integrations-lab" [ref=e198] [cursor=pointer]:
+          - generic [ref=e200]: External Integration
+          - generic [ref=e201]:
+            - heading "Slack Notifier Hook" [level=3] [ref=e202]
+            - paragraph [ref=e203]: Sends real-time Slack notifications when Claude Code completes tasks or encounters errors.
+          - generic [ref=e204]:
+            - generic [ref=e205]: NOTIFICATION
+            - generic [ref=e206]: STOP
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]: Python
+              - generic [ref=e211]: "@integrations-lab"
+              - generic [ref=e212]:
+                - img [ref=e213]
+                - text: "43"
+            - link "View Slack Notifier Hook on GitHub" [ref=e215]:
+              - /url: https://github.com/example/slack-notifier-hook
+              - text: GitHub
+              - img [ref=e216]
+        - article "Auto Test Runner by qa-tools" [ref=e218] [cursor=pointer]:
+          - generic [ref=e220]: Testing & Quality
+          - generic [ref=e221]:
+            - heading "Auto Test Runner" [level=3] [ref=e222]
+            - paragraph [ref=e223]: Automatically runs your test suite after Claude Code modifies source files, surfacing failures instantly.
+          - generic [ref=e225]: POST_TOOL_USE
+          - generic [ref=e226]:
+            - generic [ref=e227]:
+              - generic [ref=e228]: Shell
+              - generic [ref=e230]: "@qa-tools"
+              - generic [ref=e231]:
+                - img [ref=e232]
+                - text: "61"
+            - link "View Auto Test Runner on GitHub" [ref=e234]:
+              - /url: https://github.com/example/test-runner-hook
+              - text: GitHub
+              - img [ref=e235]
+        - article "Claude Hooks 101 by learn-claude" [ref=e237] [cursor=pointer]:
+          - generic [ref=e239]: Learning & Examples
+          - generic [ref=e240]:
+            - heading "Claude Hooks 101" [level=3] [ref=e241]
+            - paragraph [ref=e242]: Beginner-friendly collection of annotated hook examples covering every hook type with clear explanations.
+          - generic [ref=e243]:
+            - generic [ref=e244]: PRE_TOOL_USE
+            - generic [ref=e245]: POST_TOOL_USE
+            - generic [ref=e246]: USER_PROMPT_SUBMIT
+            - generic [ref=e247]: STOP
+          - generic [ref=e248]:
+            - generic [ref=e249]:
+              - generic [ref=e250]: Python
+              - generic [ref=e252]: "@learn-claude"
+              - generic [ref=e253]:
+                - img [ref=e254]
+                - text: "129"
+            - link "View Claude Hooks 101 on GitHub" [ref=e256]:
+              - /url: https://github.com/example/claude-hooks-101
+              - text: GitHub
+              - img [ref=e257]
+        - article "Team Audit Hooks by enterprise-tools" [ref=e259] [cursor=pointer]:
+          - generic [ref=e261]: Team Collaboration
+          - generic [ref=e262]:
+            - heading "Team Audit Hooks" [level=3] [ref=e263]
+            - paragraph [ref=e264]: Enforce team coding standards and log all Claude Code activity for compliance and review.
+          - generic [ref=e265]:
+            - generic [ref=e266]: PRE_TOOL_USE
+            - generic [ref=e267]: POST_TOOL_USE
+            - generic [ref=e268]: USER_PROMPT_SUBMIT
+          - generic [ref=e269]:
+            - generic [ref=e270]:
+              - generic [ref=e271]: TypeScript
+              - generic [ref=e273]: "@enterprise-tools"
+              - generic [ref=e274]:
+                - img [ref=e275]
+                - text: "38"
+            - link "View Team Audit Hooks on GitHub" [ref=e277]:
+              - /url: https://github.com/example/team-audit-hooks
+              - text: GitHub
+              - img [ref=e278]
+        - article "Cost Guard by cloud-tools" [ref=e280] [cursor=pointer]:
+          - generic [ref=e282]: Monitoring & Observability
+          - generic [ref=e283]:
+            - heading "Cost Guard" [level=3] [ref=e284]
+            - paragraph [ref=e285]: Tracks token usage and API costs per session, alerting when thresholds are exceeded.
+          - generic [ref=e286]:
+            - generic [ref=e287]: STOP
+            - generic [ref=e288]: SUBAGENT_STOP
+          - generic [ref=e289]:
+            - generic [ref=e290]:
+              - generic [ref=e291]: Python
+              - generic [ref=e293]: "@cloud-tools"
+              - generic [ref=e294]:
+                - img [ref=e295]
+                - text: "92"
+            - link "View Cost Guard on GitHub" [ref=e297]:
+              - /url: https://github.com/example/cost-guard
+              - text: GitHub
+              - img [ref=e298]
+  - contentinfo [ref=e300]:
+    - generic [ref=e301]:
+      - generic [ref=e302]:
+        - generic [ref=e303]: H
+        - generic [ref=e304]: HookUp
+        - generic [ref=e305]: — Discover Claude Code hooks
+      - generic [ref=e306]:
+        - link "Docs" [ref=e307] [cursor=pointer]:
+          - /url: https://docs.anthropic.com/en/docs/claude-code/hooks
+        - link "GitHub" [ref=e308] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=e309]: ·
+        - generic [ref=e310]: Powered by Anthropic

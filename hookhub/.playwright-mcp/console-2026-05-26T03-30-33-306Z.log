@@ -1,0 +1,58 @@
+[    1370ms] [LOG] AdFuelError event fired: CustomEvent @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-64657ad77953d8d82b727ea5791e7be2ecd5593e139a66d673c880ff57e829b1.min.js:0
+[    1371ms] [ERROR] %c TOS was NOT accepted, AdFuel will not load. background: red;color:white; @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-64657ad77953d8d82b727ea5791e7be2ecd5593e139a66d673c880ff57e829b1.min.js:0
+[    1371ms] [LOG] AdFuelError event fired: CustomEvent @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-64657ad77953d8d82b727ea5791e7be2ecd5593e139a66d673c880ff57e829b1.min.js:0
+[    2262ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:84
+[    2269ms] [ERROR] Not signed in with the identity provider. @ https://www.cnn.com/:0
+[    3104ms] [LOG] {adSessionID: c90384c0-7027-47dd-8d2e-6787420bfca4, advertisingIdentifier: null, appSessionId: c90384c0-7027-47dd-8d2e-6787420bfca4, applicationIdentifier: www.cnn.com, applicationName: cnn} @ https://registry.api.cnn.io/bundles/fave/boltPlayer-c10c3e73/boltPlayer:0
+[    3322ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:19012:1087
+    at k._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:155549)
+    at k.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:157400)
+    at L._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:131639)
+    at L._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:214825)
+    at L._setSound (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:205314)
+    at L._handleCallback (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:198818)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:170168 @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[    3326ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:19012:1087
+    at k._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:155549)
+    at k.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:157400)
+    at L._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:131639)
+    at L._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:214825)
+    at L._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:178362)
+    at L._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:129211)
+    at L._setSource (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:125487)
+    at L._loadMedia (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:125207)
+    at Object.<anonymous> (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:175057) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[    3329ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:19012:1087
+    at k._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:155549)
+    at k.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:157400)
+    at L._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:178662)
+    at async L._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:129199)
+    at async L._setSource (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:125476) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[    3405ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:19012:1087
+    at k._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:155549)
+    at k.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:157400)
+    at L._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:131639)
+    at L._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:214825)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:187371
+    at n.execute (https://registry.api.cnn.io/bundles/fave/vendor-b9ed4bce/vendor:1:1151600)
+    at s.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-b9ed4bce/vendor:1:1153704)
+    at s.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-b9ed4bce/vendor:1:1151425)
+    at o._onPlayerVolumeChange (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:239801) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[    3406ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:19012:1087
+    at k._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:155549)
+    at k.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:157400)
+    at L._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:131639)
+    at L._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:214825)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:187540
+    at n.execute (https://registry.api.cnn.io/bundles/fave/vendor-b9ed4bce/vendor:1:1151600)
+    at s.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-b9ed4bce/vendor:1:1153704)
+    at s.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-b9ed4bce/vendor:1:1151425)
+    at o._onPlayerMuteChange (https://registry.api.cnn.io/bundles/fave/boltInstance-ce15b41c/boltInstance:1:239871) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[    3442ms] TypeError: Cannot read properties of undefined (reading 'track')
+    at c (https://www.cnn.com/:19334:1242)
+    at T (https://www.cnn.com/:19334:1443)

@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/* ── Color tokens ── */
+:root {
+  --background:   #faf9f5;
+  --foreground:   #141413;
+  --accent:       #6366f1;
+  --accent-hover: #4f46e5;
+  --accent-blue:  #6a9bcc;
+  --accent-green: #788c5d;
+  --light-gray:   #e8e6dc;
+  --slate-light:  #6b7280;
+  --border:       rgba(0, 0, 0, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #141413;
+    --foreground: #faf9f5;
+    --border:     rgba(255, 255, 255, 0.1);
+    --light-gray: #2a2a28;
+  }
+}
+
+/* ── Theme mapping ── */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-poppins);
+  --font-body: var(--font-lora);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-lora), Georgia, serif;
+}
+
+/* ── Keyframes ── */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Animation utilities ── */
+@theme {
+  --animate-fade-in:    fade-in 0.5s ease-out both;
+  --animate-slide-up:   slide-up 0.5s ease-out both;
+  --animate-float:      float 3s ease-in-out infinite;
+  --animate-pulse-slow: pulse-slow 2.5s ease-in-out infinite;
+  --animate-spin-slow:  spin-slow 8s linear infinite;
+}
+
+/* ── Stagger delays ── */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+.stagger-6 { animation-delay: 0.6s; }
+
+.animation-delay-200  { animation-delay: 0.2s; }
+.animation-delay-400  { animation-delay: 0.4s; }
+.animation-delay-600  { animation-delay: 0.6s; }

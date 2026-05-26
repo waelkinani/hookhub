@@ -1,0 +1,497 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e10]: HookHub
+        - generic [ref=e12]:
+          - img [ref=e13]
+          - searchbox "Search hooks" [ref=e15]
+        - link "Claude Code on GitHub" [ref=e16] [cursor=pointer]:
+          - /url: https://github.com/anthropics/claude-code
+          - img [ref=e17]
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - img [ref=e23]
+        - text: 18 hooks and counting
+      - heading "Discover Claude Code Hooks" [level=1] [ref=e25]
+      - paragraph [ref=e26]: A community-driven gallery of open-source hooks for Claude Code. Find pre-built hooks to automate your workflow, enforce security policies, monitor agents, and more.
+      - generic [ref=e27]:
+        - link "Read the Docs" [ref=e28] [cursor=pointer]:
+          - /url: https://docs.anthropic.com/en/docs/claude-code/hooks
+          - text: Read the Docs
+          - img [ref=e29]
+        - link "Browse All Hooks" [ref=e31] [cursor=pointer]:
+          - /url: "#all-hooks"
+          - text: Browse All Hooks
+          - img [ref=e32]
+    - main [ref=e34]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - heading "Featured" [level=2] [ref=e38]
+          - generic [ref=e39]: — curated picks
+        - generic [ref=e40]:
+          - generic [ref=e42]:
+            - generic [ref=e43]:
+              - heading "Awesome Claude Code" [level=3] [ref=e44]
+              - generic [ref=e45]:
+                - img [ref=e46]
+                - text: Featured
+            - paragraph [ref=e48]: The definitive curated list of awesome commands, hooks, slash commands, CLI tools, CLAUDE.md files, and workflows for Claude Code
+            - generic [ref=e49]:
+              - generic [ref=e50]: Learning & Examples
+              - generic [ref=e53]: Markdown
+            - generic [ref=e54]:
+              - generic [ref=e55]: PreToolUse
+              - generic [ref=e56]: PostToolUse
+              - generic [ref=e57]: UserPromptSubmit
+              - generic [ref=e58]: Notification
+              - generic [ref=e59]: Stop
+            - generic [ref=e60]:
+              - generic [ref=e61]:
+                - generic [ref=e62]: hesreallyhim
+                - generic [ref=e63]:
+                  - img [ref=e64]
+                  - generic [ref=e66]: 17.4k
+              - link "View Awesome Claude Code on GitHub" [ref=e67] [cursor=pointer]:
+                - /url: https://github.com/hesreallyhim/awesome-claude-code
+                - img [ref=e68]
+                - text: View
+                - img [ref=e70]
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - heading "Claude Code Hooks Mastery" [level=3] [ref=e75]
+              - generic [ref=e76]:
+                - img [ref=e77]
+                - text: Featured
+            - paragraph [ref=e79]: Demonstrates all 8 hook lifecycle events with complete implementations including security filtering, TTS feedback, and sub-agents
+            - generic [ref=e80]:
+              - generic [ref=e81]: Workflow Automation
+              - generic [ref=e84]: Python
+            - generic [ref=e85]:
+              - generic [ref=e86]: PreToolUse
+              - generic [ref=e87]: PostToolUse
+              - generic [ref=e88]: UserPromptSubmit
+              - generic [ref=e89]: Notification
+              - generic [ref=e90]: Stop
+              - generic [ref=e91]: SubagentStart
+              - generic [ref=e92]: SubagentStop
+              - generic [ref=e93]: SubagentStream
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - generic [ref=e96]: disler
+                - generic [ref=e97]:
+                  - img [ref=e98]
+                  - generic [ref=e100]: 1.9k
+              - link "View Claude Code Hooks Mastery on GitHub" [ref=e101] [cursor=pointer]:
+                - /url: https://github.com/disler/claude-code-hooks-mastery
+                - img [ref=e102]
+                - text: View
+                - img [ref=e104]
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - heading "Multi-Agent Observability" [level=3] [ref=e109]
+              - generic [ref=e110]:
+                - img [ref=e111]
+                - text: Featured
+            - paragraph [ref=e113]: Complete observability into Claude Code agent behavior with real-time capture, storage, and visualization of Hook events across multiple concurrent agents
+            - generic [ref=e114]:
+              - generic [ref=e115]: Monitoring & Observability
+              - generic [ref=e118]: Python
+            - generic [ref=e119]:
+              - generic [ref=e120]: SubagentStart
+              - generic [ref=e121]: SubagentStop
+              - generic [ref=e122]: SubagentStream
+              - generic [ref=e123]: Notification
+            - generic [ref=e124]:
+              - generic [ref=e125]:
+                - generic [ref=e126]: disler
+                - generic [ref=e127]:
+                  - img [ref=e128]
+                  - generic [ref=e130]: "803"
+              - link "View Multi-Agent Observability on GitHub" [ref=e131] [cursor=pointer]:
+                - /url: https://github.com/disler/claude-code-hooks-multi-agent-observability
+                - img [ref=e132]
+                - text: View
+                - img [ref=e134]
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - heading "ClaudeKit" [level=3] [ref=e139]
+              - generic [ref=e140]:
+                - img [ref=e141]
+                - text: Featured
+            - paragraph [ref=e143]: CLI toolkit with auto-save checkpointing, code quality hooks, spec generation, and 20+ specialized subagents including code-reviewer and typescript-expert
+            - generic [ref=e144]:
+              - generic [ref=e145]: Utilities & Helpers
+              - generic [ref=e148]: TypeScript
+            - generic [ref=e149]:
+              - generic [ref=e150]: PreToolUse
+              - generic [ref=e151]: PostToolUse
+              - generic [ref=e152]: Stop
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - generic [ref=e155]: carlrannaberg
+                - generic [ref=e156]:
+                  - img [ref=e157]
+                  - generic [ref=e159]: 3.2k
+              - link "View ClaudeKit on GitHub" [ref=e160] [cursor=pointer]:
+                - /url: https://github.com/carlrannaberg/claudekit
+                - img [ref=e161]
+                - text: View
+                - img [ref=e163]
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - heading "Claude Hooks (TypeScript)" [level=3] [ref=e168]
+              - generic [ref=e169]:
+                - img [ref=e170]
+                - text: Featured
+            - paragraph [ref=e172]: TypeScript-powered hook system with full type safety and auto-completion, providing strongly-typed payloads for all hook types
+            - generic [ref=e173]:
+              - generic [ref=e174]: Utilities & Helpers
+              - generic [ref=e177]: TypeScript
+            - generic [ref=e178]:
+              - generic [ref=e179]: PreToolUse
+              - generic [ref=e180]: PostToolUse
+              - generic [ref=e181]: Notification
+              - generic [ref=e182]: Stop
+            - generic [ref=e183]:
+              - generic [ref=e184]:
+                - generic [ref=e185]: johnlindquist
+                - generic [ref=e186]:
+                  - img [ref=e187]
+                  - generic [ref=e189]: "500"
+              - link "View Claude Hooks (TypeScript) on GitHub" [ref=e190] [cursor=pointer]:
+                - /url: https://github.com/johnlindquist/claude-hooks
+                - img [ref=e191]
+                - text: View
+                - img [ref=e193]
+      - generic [ref=e195]:
+        - generic [ref=e196]:
+          - heading "All Hooks" [level=2] [ref=e198]
+          - generic [ref=e199]: — 13 available
+        - generic [ref=e200]:
+          - generic [ref=e202]:
+            - heading "Infrastructure Showcase" [level=3] [ref=e204]
+            - paragraph [ref=e205]: Innovative approach to Skills with hooks that ensure Claude intelligently selects and activates the appropriate Skill given the current context
+            - generic [ref=e206]:
+              - generic [ref=e207]: Workflow Automation
+              - generic [ref=e210]: TypeScript
+            - generic [ref=e211]:
+              - generic [ref=e212]: PreToolUse
+              - generic [ref=e213]: UserPromptSubmit
+            - generic [ref=e214]:
+              - generic [ref=e215]:
+                - generic [ref=e216]: diet103
+                - generic [ref=e217]:
+                  - img [ref=e218]
+                  - generic [ref=e220]: "350"
+              - link "View Infrastructure Showcase on GitHub" [ref=e221] [cursor=pointer]:
+                - /url: https://github.com/diet103/claude-code-infrastructure-showcase
+                - img [ref=e222]
+                - text: View
+                - img [ref=e224]
+          - generic [ref=e227]:
+            - heading "Claude Code Tools" [level=3] [ref=e229]
+            - paragraph [ref=e230]: Tmux integrations, better session management, and security-enhancing hooks for Claude Code
+            - generic [ref=e231]:
+              - generic [ref=e232]: Utilities & Helpers
+              - generic [ref=e235]: Python
+            - generic [ref=e236]:
+              - generic [ref=e237]: PreToolUse
+              - generic [ref=e238]: PostToolUse
+              - generic [ref=e239]: Notification
+            - generic [ref=e240]:
+              - generic [ref=e241]:
+                - generic [ref=e242]: pchalasani
+                - generic [ref=e243]:
+                  - img [ref=e244]
+                  - generic [ref=e246]: "280"
+              - link "View Claude Code Tools on GitHub" [ref=e247] [cursor=pointer]:
+                - /url: https://github.com/pchalasani/claude-code-tools
+                - img [ref=e248]
+                - text: View
+                - img [ref=e250]
+          - generic [ref=e253]:
+            - heading "TypeScript Quality Hooks" [level=3] [ref=e255]
+            - paragraph [ref=e256]: Quality check hooks with SHA256 config caching for sub-5ms validation performance on every file save
+            - generic [ref=e257]:
+              - generic [ref=e258]: Testing & Quality
+              - generic [ref=e261]: TypeScript
+            - generic [ref=e262]:
+              - generic [ref=e263]: PreToolUse
+              - generic [ref=e264]: PostToolUse
+            - generic [ref=e265]:
+              - generic [ref=e266]:
+                - generic [ref=e267]: bartolli
+                - generic [ref=e268]:
+                  - img [ref=e269]
+                  - generic [ref=e271]: "180"
+              - link "View TypeScript Quality Hooks on GitHub" [ref=e272] [cursor=pointer]:
+                - /url: https://github.com/bartolli/typescript-quality-hooks
+                - img [ref=e273]
+                - text: View
+                - img [ref=e275]
+          - generic [ref=e278]:
+            - heading "CCHooks SDK" [level=3] [ref=e280]
+            - paragraph [ref=e281]: Lightweight Python SDK for building and managing Claude Code hooks with ease
+            - generic [ref=e282]:
+              - generic [ref=e283]: Utilities & Helpers
+              - generic [ref=e286]: Python
+            - generic [ref=e287]:
+              - generic [ref=e288]: PreToolUse
+              - generic [ref=e289]: PostToolUse
+            - generic [ref=e290]:
+              - generic [ref=e291]:
+                - generic [ref=e292]: GowayLee
+                - generic [ref=e293]:
+                  - img [ref=e294]
+                  - generic [ref=e296]: "156"
+              - link "View CCHooks SDK on GitHub" [ref=e297] [cursor=pointer]:
+                - /url: https://github.com/GowayLee/cchooks
+                - img [ref=e298]
+                - text: View
+                - img [ref=e300]
+          - generic [ref=e303]:
+            - heading "Claude Hooks PHP SDK" [level=3] [ref=e305]
+            - paragraph [ref=e306]: Laravel-inspired PHP SDK for elegant hook development and workflow automation
+            - generic [ref=e307]:
+              - generic [ref=e308]: Utilities & Helpers
+              - generic [ref=e311]: PHP
+            - generic [ref=e312]:
+              - generic [ref=e313]: PreToolUse
+              - generic [ref=e314]: PostToolUse
+              - generic [ref=e315]: UserPromptSubmit
+            - generic [ref=e316]:
+              - generic [ref=e317]:
+                - generic [ref=e318]: beyondcode
+                - generic [ref=e319]:
+                  - img [ref=e320]
+                  - generic [ref=e322]: "143"
+              - link "View Claude Hooks PHP SDK on GitHub" [ref=e323] [cursor=pointer]:
+                - /url: https://github.com/beyondcode/claude-code-hooks-sdk
+                - img [ref=e324]
+                - text: View
+                - img [ref=e326]
+          - generic [ref=e329]:
+            - heading "Claude Hub" [level=3] [ref=e331]
+            - paragraph [ref=e332]: GitHub webhook service for seamless integration with Claude Code workflows
+            - generic [ref=e333]:
+              - generic [ref=e334]: External Integration
+              - generic [ref=e337]: TypeScript
+            - generic [ref=e338]:
+              - generic [ref=e339]: Notification
+              - generic [ref=e340]: UserPromptSubmit
+            - generic [ref=e341]:
+              - generic [ref=e342]:
+                - generic [ref=e343]: claude-did-this
+                - generic [ref=e344]:
+                  - img [ref=e345]
+                  - generic [ref=e347]: "98"
+              - link "View Claude Hub on GitHub" [ref=e348] [cursor=pointer]:
+                - /url: https://github.com/claude-did-this/claude-hub
+                - img [ref=e349]
+                - text: View
+                - img [ref=e351]
+          - generic [ref=e354]:
+            - heading "Security Validator" [level=3] [ref=e356]
+            - paragraph [ref=e357]: Comprehensive security validation hooks to protect against malicious code execution and unwanted file system changes
+            - generic [ref=e358]:
+              - generic [ref=e359]: Security & Validation
+              - generic [ref=e362]: Python
+            - generic [ref=e363]:
+              - generic [ref=e364]: PreToolUse
+              - generic [ref=e365]: PostToolUse
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - generic [ref=e368]: security-first
+                - generic [ref=e369]:
+                  - img [ref=e370]
+                  - generic [ref=e372]: "87"
+              - link "View Security Validator on GitHub" [ref=e373] [cursor=pointer]:
+                - /url: https://github.com/security-first/claude-security-hooks
+                - img [ref=e374]
+                - text: View
+                - img [ref=e376]
+          - generic [ref=e379]:
+            - heading "Testing Automation Suite" [level=3] [ref=e381]
+            - paragraph [ref=e382]: Automated testing hooks that validate code quality and run comprehensive test suites on every change
+            - generic [ref=e383]:
+              - generic [ref=e384]: Testing & Quality
+              - generic [ref=e387]: JavaScript
+            - generic [ref=e388]:
+              - generic [ref=e389]: PostToolUse
+              - generic [ref=e390]: Stop
+            - generic [ref=e391]:
+              - generic [ref=e392]:
+                - generic [ref=e393]: test-masters
+                - generic [ref=e394]:
+                  - img [ref=e395]
+                  - generic [ref=e397]: "76"
+              - link "View Testing Automation Suite on GitHub" [ref=e398] [cursor=pointer]:
+                - /url: https://github.com/test-masters/claude-testing-hooks
+                - img [ref=e399]
+                - text: View
+                - img [ref=e401]
+          - generic [ref=e404]:
+            - heading "Team Collaboration Tools" [level=3] [ref=e406]
+            - paragraph [ref=e407]: Enhanced team workflows with shared contexts, notifications, and collaborative features for distributed teams
+            - generic [ref=e408]:
+              - generic [ref=e409]: Team Collaboration
+              - generic [ref=e412]: TypeScript
+            - generic [ref=e413]:
+              - generic [ref=e414]: Notification
+              - generic [ref=e415]: UserPromptSubmit
+            - generic [ref=e416]:
+              - generic [ref=e417]:
+                - generic [ref=e418]: teamwork-ai
+                - generic [ref=e419]:
+                  - img [ref=e420]
+                  - generic [ref=e422]: "65"
+              - link "View Team Collaboration Tools on GitHub" [ref=e423] [cursor=pointer]:
+                - /url: https://github.com/teamwork-ai/claude-team-hooks
+                - img [ref=e424]
+                - text: View
+                - img [ref=e426]
+          - generic [ref=e429]:
+            - heading "Learning Examples Collection" [level=3] [ref=e431]
+            - paragraph [ref=e432]: Curated collection of educational hook examples for beginners and advanced users wanting to learn from real implementations
+            - generic [ref=e433]:
+              - generic [ref=e434]: Learning & Examples
+              - generic [ref=e437]: Python
+            - generic [ref=e438]:
+              - generic [ref=e439]: PreToolUse
+              - generic [ref=e440]: PostToolUse
+              - generic [ref=e441]: UserPromptSubmit
+            - generic [ref=e442]:
+              - generic [ref=e443]:
+                - generic [ref=e444]: learn-claude
+                - generic [ref=e445]:
+                  - img [ref=e446]
+                  - generic [ref=e448]: "54"
+              - link "View Learning Examples Collection on GitHub" [ref=e449] [cursor=pointer]:
+                - /url: https://github.com/learn-claude/hook-examples
+                - img [ref=e450]
+                - text: View
+                - img [ref=e452]
+          - generic [ref=e455]:
+            - heading "Workflow Orchestrator" [level=3] [ref=e457]
+            - paragraph [ref=e458]: Advanced workflow orchestration with conditional logic and parallel execution support for complex multi-step tasks
+            - generic [ref=e459]:
+              - generic [ref=e460]: Workflow Automation
+              - generic [ref=e463]: Go
+            - generic [ref=e464]:
+              - generic [ref=e465]: PreToolUse
+              - generic [ref=e466]: PostToolUse
+              - generic [ref=e467]: SubagentStart
+            - generic [ref=e468]:
+              - generic [ref=e469]:
+                - generic [ref=e470]: workflow-pro
+                - generic [ref=e471]:
+                  - img [ref=e472]
+                  - generic [ref=e474]: "43"
+              - link "View Workflow Orchestrator on GitHub" [ref=e475] [cursor=pointer]:
+                - /url: https://github.com/workflow-pro/claude-orchestrator
+                - img [ref=e476]
+                - text: View
+                - img [ref=e478]
+          - generic [ref=e481]:
+            - heading "Monitoring Dashboard" [level=3] [ref=e483]
+            - paragraph [ref=e484]: Real-time dashboard for monitoring Claude Code performance, token usage, and resource consumption across sessions
+            - generic [ref=e485]:
+              - generic [ref=e486]: Monitoring & Observability
+              - generic [ref=e489]: TypeScript
+            - generic [ref=e490]:
+              - generic [ref=e491]: SubagentStream
+              - generic [ref=e492]: Notification
+            - generic [ref=e493]:
+              - generic [ref=e494]:
+                - generic [ref=e495]: monitor-claude
+                - generic [ref=e496]:
+                  - img [ref=e497]
+                  - generic [ref=e499]: "39"
+              - link "View Monitoring Dashboard on GitHub" [ref=e500] [cursor=pointer]:
+                - /url: https://github.com/monitor-claude/dashboard-hooks
+                - img [ref=e501]
+                - text: View
+                - img [ref=e503]
+          - generic [ref=e506]:
+            - heading "External API Integrator" [level=3] [ref=e508]
+            - paragraph [ref=e509]: Seamless integration with external APIs and services through configurable hooks and retry logic
+            - generic [ref=e510]:
+              - generic [ref=e511]: External Integration
+              - generic [ref=e514]: JavaScript
+            - generic [ref=e515]:
+              - generic [ref=e516]: PreToolUse
+              - generic [ref=e517]: PostToolUse
+            - generic [ref=e518]:
+              - generic [ref=e519]:
+                - generic [ref=e520]: api-bridge
+                - generic [ref=e521]:
+                  - img [ref=e522]
+                  - generic [ref=e524]: "32"
+              - link "View External API Integrator on GitHub" [ref=e525] [cursor=pointer]:
+                - /url: https://github.com/api-bridge/claude-integrations
+                - img [ref=e526]
+                - text: View
+                - img [ref=e528]
+    - contentinfo [ref=e530]:
+      - generic [ref=e532]:
+        - generic [ref=e533]:
+          - generic [ref=e534]:
+            - img [ref=e536]
+            - generic [ref=e538]: HookHub
+          - paragraph [ref=e539]: Discover and share community-driven hooks for Claude Code. Enhance your AI-powered development workflow.
+        - generic [ref=e540]:
+          - heading "Resources" [level=3] [ref=e541]
+          - list [ref=e542]:
+            - listitem [ref=e543]:
+              - link "Documentation" [ref=e544] [cursor=pointer]:
+                - /url: https://docs.anthropic.com/en/docs/claude-code/hooks
+            - listitem [ref=e545]:
+              - link "Getting Started" [ref=e546] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e547]:
+              - link "Hook Examples" [ref=e548] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e549]:
+              - link "Awesome Claude Code" [ref=e550] [cursor=pointer]:
+                - /url: https://github.com/hesreallyhim/awesome-claude-code
+        - generic [ref=e551]:
+          - heading "Community" [level=3] [ref=e552]
+          - list [ref=e553]:
+            - listitem [ref=e554]:
+              - link "Contribute" [ref=e555] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e556]:
+              - link "Submit a Hook" [ref=e557] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e558]:
+              - link "Discussions" [ref=e559] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e560]:
+              - link "Showcase" [ref=e561] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e562]:
+          - heading "Company" [level=3] [ref=e563]
+          - list [ref=e564]:
+            - listitem [ref=e565]:
+              - link "About Anthropic" [ref=e566] [cursor=pointer]:
+                - /url: https://www.anthropic.com
+            - listitem [ref=e567]:
+              - link "Claude" [ref=e568] [cursor=pointer]:
+                - /url: https://www.anthropic.com/claude
+            - listitem [ref=e569]:
+              - link "Privacy Policy" [ref=e570] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e571]:
+              - link "Terms of Service" [ref=e572] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=e575]:
+        - paragraph [ref=e576]:
+          - text: Built with
+          - img [ref=e577]
+          - text: for the Claude Code community
+        - paragraph [ref=e579]: © 2026 HookHub. Made with Claude Code.
+  - button "Open Next.js Dev Tools" [ref=e585] [cursor=pointer]:
+    - img [ref=e586]
